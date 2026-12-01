@@ -1,0 +1,46 @@
+{
+  "dataset": "https://huggingface.co/datasets/Hermanni/sen12mscr",
+  "revision": "67cc2d43724a15167c050dd3060ede0e52d71e55",
+  "original_split_source": "https://github.com/PatrickTUM/UnCRtainTS/blob/main/data/dataLoader.py",
+  "validation_policy": "Reserved from original author training split; author validation and test remain untouched",
+  "sampling": "4 train or 2 validation samples from each of the first and last parquet row groups per selected scene, equally spaced in each row group",
+  "counts": {
+    "train": 64,
+    "val": 16
+  },
+  "scenes": {
+    "train": {
+      "spring": [
+        1,
+        6
+      ],
+      "summer": [
+        4,
+        7
+      ],
+      "fall": [
+        1,
+        3
+      ],
+      "winter": [
+        8,
+        21
+      ]
+    },
+    "val": {
+      "spring": [
+        8
+      ],
+      "summer": [
+        11
+      ],
+      "fall": [
+        4
+      ],
+      "winter": [
+        25
+      ]
+    }
+  },
+  "warning": "Scene membership checked against author training list; validation reserved from that list. Original rasters/CRS unavailable, so grid alignment, invalid masks, exact mirror-to-original correspondence and geographical overlap across different scene IDs remain unverified. This is a deliberately small subset; no coverage balance assumed."
+}

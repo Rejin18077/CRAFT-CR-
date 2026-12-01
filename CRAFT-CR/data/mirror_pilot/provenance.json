@@ -1,0 +1,25 @@
+{
+  "dataset": "https://huggingface.co/datasets/Hermanni/sen12mscr",
+  "mirror_revision_at_fetch": "67cc2d43724a15167c050dd3060ede0e52d71e55",
+  "viewer_endpoint": "https://datasets-server.huggingface.co/rows",
+  "caveat": "Viewer response is not revision-pinned; verify data against revision and official release. Sample grouping and official split equivalence not verified; TIFF CRS and registration metadata absent. This subset is not benchmark representative.",
+  "license": "CC BY 4.0 per mirror card",
+  "requests": [
+    [
+      "train",
+      0
+    ],
+    [
+      "train",
+      600
+    ],
+    [
+      "train",
+      1200
+    ],
+    [
+      "validation",
+      0
+    ]
+  ]
+}

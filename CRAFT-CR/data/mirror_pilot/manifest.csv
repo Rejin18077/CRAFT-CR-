@@ -1,0 +1,5 @@
+id,roi,season,scene,split,path,source_offset
+spring_1_p100,spring:1,spring,1,train,/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/mirror_pilot/samples/spring_1_p100.npz,0
+spring_1_p682,spring:1,spring,1,train,/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/mirror_pilot/samples/spring_1_p682.npz,600
+spring_6_p557,spring:6,spring,6,train,/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/mirror_pilot/samples/spring_6_p557.npz,1200
+spring_17_p100,spring:17,spring,17,val,/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/mirror_pilot/samples/spring_17_p100.npz,0
