@@ -1,0 +1,29 @@
+{
+  "samples": 192,
+  "by_split_and_season": {
+    "train:fall": 32,
+    "train:spring": 32,
+    "train:summer": 32,
+    "train:winter": 32,
+    "val:fall": 16,
+    "val:spring": 16,
+    "val:summer": 16,
+    "val:winter": 16
+  },
+  "scene_counts": {
+    "train": 12,
+    "val": 4
+  },
+  "scene_ids_disjoint": true,
+  "sha256_shape_finite": "pass",
+  "not_verified": [
+    "original GeoTIFF correspondence",
+    "CRS and grid alignment",
+    "subpixel registration",
+    "geographic overlap across scene IDs",
+    "nodata masks",
+    "band order",
+    "SAR units"
+  ],
+  "warning": "Shapes and finite values do not establish physical validity or registration."
+}
