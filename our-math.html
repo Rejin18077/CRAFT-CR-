@@ -1,0 +1,27 @@
+<section id="our-math">
+<h2>The gated fusion module, used at three scales</h2>
+<hr style="position:absolute; left:128px; top:222px; width:1664px; border-top:2px solid #B9CBD6">
+<p class="note" style="left:128px; top:256px; width:300px"><b>1. Score cloud</b></p>
+<img src="/_blob/495a087c10c47bdc6fc976b9105c253a" alt="M equals sigmoid of a 1 by 1 convolution of GELU of a 3 by 3 convolution of X" style="position:absolute; left:440px; top:244px; width:736px; height:64px; object-fit:contain">
+<p class="note" style="left:1240px; top:236px; width:552px">One value per pixel, from the cloudy image X only.</p>
+<hr style="position:absolute; left:128px; top:334px; width:1664px; border-top:2px solid #B9CBD6">
+<p class="note" style="left:128px; top:368px; width:300px"><b>2. Align features</b></p>
+<img src="/_blob/557126f5fb71eca2d36181c468033aeb" alt="o tilde equals a 1 by 1 convolution of the optical features, s tilde equals a 1 by 1 convolution of the radar features" style="position:absolute; left:440px; top:356px; width:739px; height:64px; object-fit:contain">
+<p class="note" style="left:1240px; top:348px; width:552px">Project optical features O and radar features S to a shared space.</p>
+<hr style="position:absolute; left:128px; top:446px; width:1664px; border-top:2px solid #B9CBD6">
+<p class="note" style="left:128px; top:480px; width:300px"><b>3. Compute gate</b></p>
+<img src="/_blob/878e0c6c2ae51e9bbf3ca5a263bdf775" alt="G equals sigmoid of a 1 by 1 convolution of GELU of a 3 by 3 convolution of the concatenation of o tilde, s tilde and M" style="position:absolute; left:440px; top:472px; width:780px; height:53px; object-fit:contain">
+<p class="note" style="left:1240px; top:460px; width:552px">One weight per pixel and channel. Bias −1 starts G near 0.27, so mostly optical.</p>
+<hr style="position:absolute; left:128px; top:558px; width:1664px; border-top:2px solid #B9CBD6">
+<p class="note" style="left:128px; top:592px; width:300px"><b>4. Blend</b></p>
+<img src="/_blob/83efbcd8ec44dd87c7312839ca6d321d" alt="F equals one minus G times o tilde plus G times s tilde, elementwise" style="position:absolute; left:440px; top:580px; width:593px; height:64px; object-fit:contain">
+<p class="note" style="left:1240px; top:572px; width:552px">G near 0 keeps optical features. G near 1 uses radar features.</p>
+<hr style="position:absolute; left:128px; top:670px; width:1664px; border-top:2px solid #B9CBD6">
+<p class="note" style="left:128px; top:704px; width:500px"><b>C1</b> sets M to zero, so the gate sees only the two feature maps.</p>
+<p class="note" style="left:692px; top:704px; width:500px"><b>C3</b> adds R, a one-channel map computed from the same three inputs.</p>
+<p class="note" style="left:1256px; top:704px; width:536px"><b>Loss unchanged:</b> L1 only. M has no cloud labels, so it isn’t a verified cloud detector.</p>
+<p class="foot">Innovations</p>
+<p class="num">8</p>
+<aside>[50 seconds]
+The fusion module has four steps. First, M: two convolutions on the cloudy image and a sigmoid give one value between zero and one per pixel. Second, one-by-one convolutions project both sets of features into a shared space. Third, the gate G: we concatenate both features with M, apply two convolutions and a sigmoid, and get a weight for every pixel and channel. Its bias starts at minus one, so G begins near 0.27, mostly optical. Fourth, the blend: G near zero keeps optical features, and G near one uses radar. C1 drops M. C3 adds a reliability map from the same inputs. The loss is still L1, so M has no cloud labels and isn’t a verified cloud detector.</aside>
+</section>

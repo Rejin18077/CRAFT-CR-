@@ -1,0 +1,18 @@
+<section id="intuition">
+<h2>Our intuition: choose the sensor pixel by pixel</h2>
+<p style="position:absolute; left:128px; top:216px; width:1664px; font-size:32px; line-height:1.3">Optical carries colour but fails under cloud. Radar sees through cloud but has no colour. We built the choice between them in four steps and measured each one.</p>
+<div style="position:absolute; left:128px; top:344px; width:1664px">
+<table>
+<tr class="head"><th style="width:10%">Version</th><th style="width:43%">What changes</th><th style="width:47%">Why we tried it</th></tr>
+<tr><td>B</td><td>Separate optical and radar encoders, then concatenate</td><td>Let each sensor form its own features first</td></tr>
+<tr><td>C1</td><td>Replace concatenation with a learned gate G at three scales</td><td>Choose optical or radar per pixel and channel</td></tr>
+<tr class="ours"><td>C2</td><td>Feed a learned cloud score M into the gate</td><td>Tell the gate where the optical image may be cloudy</td></tr>
+<tr><td>C3</td><td>Add a learned reliability map R to the gate</td><td>Tell the gate how far to trust radar</td></tr>
+</table>
+</div>
+<p class="note" style="left:128px; top:810px; width:1664px"><b>Held fixed across B to C3:</b> encoders, decoder, triangular attention blocks, L1 loss, data, seed and schedule.</p>
+<p class="foot">Innovations</p>
+<p class="num">6</p>
+<aside>[25 seconds]
+Our intuition was that the network should choose the sensor for each pixel. Optical has colour but fails under cloud; radar sees through it. We built this in four steps. B separates the encoders. C1 adds a learned gate. C2 tells the gate where cloud may be. C3, our original proposal, adds a reliability map. Everything else stays fixed from B to C3.</aside>
+</section>

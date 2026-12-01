@@ -1,0 +1,30 @@
+:root {
+  --ink: #11212D; --muted: #465763; --paper: #F5F7F8; --panel: #E4EAEE; --dark: #0E2A3A;
+  --opt: #1D5C9E; --opt-pale: #D6E4F2; --sar: #A9500B; --sar-pale: #F6DFCB; --light: #EEF3F6; --soft: #B9CBD6;
+}
+body { font-family: 'Inter', Arial, sans-serif; color: #11212D; }
+section { padding: 128px 128px 160px; background: #F5F7F8; color: #11212D; }
+section.darkslide { background: #0E2A3A; color: #EEF3F6; }
+h1 { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 76px; font-weight: 600; line-height: 1.1; }
+h2 { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 52px; font-weight: 600; line-height: 1.15; }
+h3 { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 32px; font-weight: 600; line-height: 1.2; }
+p { font-size: 28px; line-height: 1.35; }
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1300px; font-size: 24px; line-height: 1.2; color: #465763; }
+.num { position: absolute; right: 128px; bottom: 64px; width: 100px; font-size: 24px; line-height: 1.2; text-align: right; color: #465763; }
+.darkslide .foot, .darkslide .num { color: #B9CBD6; }
+.box { position: absolute; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 6px; background: #E4EAEE; }
+.bt { font-size: 24px; font-weight: 600; line-height: 1.2; text-align: center; }
+.bs { font-size: 24px; line-height: 1.2; text-align: center; }
+.opt { background: #D6E4F2; border: 2px solid #1D5C9E; }
+.sar { background: #F6DFCB; border: 2px solid #A9500B; }
+.plain { background: #E4EAEE; border: 2px solid #7C8F9B; }
+.new { background: #0E2A3A; }
+.new .bt, .new .bs { color: #EEF3F6; }
+.note { position: absolute; font-size: 28px; line-height: 1.35; }
+.lab { position: absolute; font-size: 24px; line-height: 1.2; color: #465763; }
+.card { position: absolute; box-sizing: border-box; background: #E4EAEE; border-radius: 8px; padding: 32px 36px; display: flex; flex-direction: column; gap: 18px; }
+.big { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 76px; font-weight: 600; line-height: 1; }
+table { font-size: 28px; }
+th { font-weight: 600; }
+tr.head { background: #0E2A3A; color: #EEF3F6; }
+tr.ours { background: #D6E4F2; }

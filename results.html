@@ -1,0 +1,24 @@
+<section id="results">
+<h2>C2 has the lowest validation error and beats both baselines</h2>
+<div style="position:absolute; left:128px; top:228px; width:1664px">
+<table>
+<tr class="head"><th style="width:21%">Model</th><th style="width:27%">Fusion</th><th style="width:10%; text-align:right">Params</th><th style="width:10%; text-align:right">Val MAE</th><th style="width:11%; text-align:right">Test MAE</th><th style="width:7%; text-align:right">PSNR</th><th style="width:7%; text-align:right">SAM</th><th style="width:7%; text-align:right">SSIM</th></tr>
+<tr><td>CR-Former-L</td><td>Optical only</td><td>26.16M</td><td>0.0538</td><td>0.0540</td><td>23.75</td><td>14.48</td><td>0.565</td></tr>
+<tr><td>ATT-CR (A1)</td><td>Early concatenation</td><td>6.94M</td><td>0.0522</td><td>0.0433</td><td>25.36</td><td>9.74</td><td>0.786</td></tr>
+<tr><td>B</td><td>Two encoders, concat</td><td>6.59M</td><td>0.0376</td><td>0.0498</td><td>25.09</td><td>10.17</td><td>0.766</td></tr>
+<tr><td>C1</td><td>Gate</td><td>7.52M</td><td>0.0419</td><td>0.0434</td><td>25.34</td><td>10.71</td><td>0.771</td></tr>
+<tr class="ours"><td>C2 (final)</td><td>Gate + M</td><td>7.53M</td><td>0.0372</td><td>0.0389</td><td>26.16</td><td>8.80</td><td>0.787</td></tr>
+<tr><td>C3 (proposed first)</td><td>Gate + M + R</td><td>8.40M</td><td>0.0472</td><td>0.0389</td><td>26.29</td><td>8.99</td><td>0.774</td></tr>
+</table>
+</div>
+<p class="big" style="position:absolute; left:128px; top:686px; width:480px; color:#1D5C9E">−10%</p>
+<p class="note" style="left:128px; top:776px; width:480px">test MAE against ATT-CR</p>
+<p class="big" style="position:absolute; left:692px; top:686px; width:480px; color:#1D5C9E">−28%</p>
+<p class="note" style="left:692px; top:776px; width:480px">test MAE against CR-Former-L</p>
+<p class="big" style="position:absolute; left:1256px; top:686px; width:536px; color:#1D5C9E">104 of 128</p>
+<p class="note" style="left:1256px; top:776px; width:536px">test images better than ATT-CR, with a lower average in all 4 scenes</p>
+<p class="foot">Innovations. Active parameters. PSNR, SAM and SSIM are on test. One seed (42).</p>
+<p class="num">9</p>
+<aside>[35 seconds]
+These are the results. We chose C2 because it has the lowest validation error, 0.0372. On test its error is 0.0389. That’s 10 percent below ATT-CR and 28 percent below CR-Former-L. Against ATT-CR it wins on 104 of 128 test images, and its average is lower in all four scenes. C3 ties it on test, with slightly better PSNR, but has worse validation error and needs more parameters. C2 also beats B on validation, but only by 0.0004.</aside>
+</section>

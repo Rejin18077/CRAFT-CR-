@@ -1,0 +1,59 @@
+<section id="our-arch">
+<h2>C2: two encoders, gated fusion at three scales</h2>
+<!-- OPTIN 128,258,200,96  O1 400,258,220,96  O2 720,258,220,96  O3 1040,258,220,96  M 128,470,200,100  F1 400,470,220,100  F2 720,470,220,100  F3 1040,470,220,100  SARIN 128,690,200,96  S1 400,690  S2 720,690  S3 1040,690 (220x96)  D2 1340,470,220,100  D1 1340,258,220,96  OUT 1612,258,180,96 -->
+<div class="box opt" style="left:128px; top:258px; width:200px; height:96px"><p class="bt">Cloudy optical</p><p class="bs">13 bands</p></div>
+<div class="box opt" style="left:400px; top:258px; width:220px; height:96px"><p class="bt">Optical 1</p><p class="bs">1 block, 48 ch</p></div>
+<div class="box opt" style="left:720px; top:258px; width:220px; height:96px"><p class="bt">Optical 2</p><p class="bs">2 blocks, 96 ch</p></div>
+<div class="box opt" style="left:1040px; top:258px; width:220px; height:96px"><p class="bt">Optical 3</p><p class="bs">8 blocks, 192 ch</p></div>
+<div class="box plain" style="left:1340px; top:258px; width:220px; height:96px"><p class="bt">Decoder 1</p><p class="bs">1 block, 48 ch</p></div>
+<div class="box opt" style="left:1612px; top:258px; width:180px; height:96px"><p class="bt">Output</p><p class="bs">13 bands</p></div>
+<div class="box new" style="left:128px; top:470px; width:200px; height:100px"><p class="bt">Cloud score M</p><p class="bs">2 conv layers</p></div>
+<div class="box new" style="left:400px; top:470px; width:220px; height:100px"><p class="bt">Gated fusion 1</p><p class="bs">256 × 256</p></div>
+<div class="box new" style="left:720px; top:470px; width:220px; height:100px"><p class="bt">Gated fusion 2</p><p class="bs">128 × 128</p></div>
+<div class="box new" style="left:1040px; top:470px; width:220px; height:100px"><p class="bt">Gated fusion 3</p><p class="bs">64 × 64</p></div>
+<div class="box plain" style="left:1340px; top:470px; width:220px; height:100px"><p class="bt">Decoder 2</p><p class="bs">2 blocks, 96 ch</p></div>
+<div class="box sar" style="left:128px; top:690px; width:200px; height:96px"><p class="bt">Radar (SAR)</p><p class="bs">2 channels</p></div>
+<div class="box new" style="left:400px; top:690px; width:220px; height:96px"><p class="bt">Radar 1</p><p class="bs">conv, 48 ch</p></div>
+<div class="box new" style="left:720px; top:690px; width:220px; height:96px"><p class="bt">Radar 2</p><p class="bs">conv, 96 ch</p></div>
+<div class="box new" style="left:1040px; top:690px; width:220px; height:96px"><p class="bt">Radar 3</p><p class="bs">conv, 192 ch</p></div>
+<x-connector x1="328" y1="306" x2="400" y2="306"></x-connector>
+<x-connector x1="620" y1="306" x2="720" y2="306"></x-connector>
+<x-connector x1="940" y1="306" x2="1040" y2="306"></x-connector>
+<x-connector x1="328" y1="738" x2="400" y2="738"></x-connector>
+<x-connector x1="620" y1="738" x2="720" y2="738"></x-connector>
+<x-connector x1="940" y1="738" x2="1040" y2="738"></x-connector>
+<x-connector x1="510" y1="354" x2="510" y2="470"></x-connector>
+<x-connector x1="830" y1="354" x2="830" y2="470"></x-connector>
+<x-connector x1="1150" y1="354" x2="1150" y2="470"></x-connector>
+<x-connector x1="510" y1="690" x2="510" y2="570"></x-connector>
+<x-connector x1="830" y1="690" x2="830" y2="570"></x-connector>
+<x-connector x1="1150" y1="690" x2="1150" y2="570"></x-connector>
+<x-connector x1="228" y1="354" x2="228" y2="470"></x-connector>
+<x-connector x1="1260" y1="520" x2="1340" y2="520"></x-connector>
+<x-connector x1="1490" y1="470" x2="1490" y2="354"></x-connector>
+<x-connector x1="1560" y1="306" x2="1612" y2="306"></x-connector>
+<x-connector x1="580" y1="470" x2="580" y2="386" head="none"></x-connector>
+<x-connector x1="580" y1="386" x2="1390" y2="386" head="none"></x-connector>
+<x-connector x1="1390" y1="386" x2="1390" y2="354"></x-connector>
+<x-connector x1="900" y1="470" x2="900" y2="432" head="none"></x-connector>
+<x-connector x1="900" y1="432" x2="1390" y2="432" head="none"></x-connector>
+<x-connector x1="1390" y1="432" x2="1390" y2="470"></x-connector>
+<x-connector x1="228" y1="570" x2="228" y2="630" head="none" style="border-style:dashed"></x-connector>
+<x-connector x1="228" y1="630" x2="1090" y2="630" head="none" style="border-style:dashed"></x-connector>
+<x-connector x1="450" y1="630" x2="450" y2="570" style="border-style:dashed"></x-connector>
+<x-connector x1="770" y1="630" x2="770" y2="570" style="border-style:dashed"></x-connector>
+<x-connector x1="1090" y1="630" x2="1090" y2="570" style="border-style:dashed"></x-connector>
+<x-connector x1="228" y1="258" x2="228" y2="228" head="none" style="color:#1D5C9E"></x-connector>
+<x-connector x1="228" y1="228" x2="1702" y2="228" head="none" style="color:#1D5C9E"></x-connector>
+<x-connector x1="1702" y1="228" x2="1702" y2="258" style="color:#1D5C9E"></x-connector>
+<p class="lab" style="left:1480px; top:190px; width:312px; text-align:right">cloudy optical added back</p>
+<div class="box new" style="left:128px; top:842px; width:40px; height:32px"></div>
+<p class="lab" style="left:184px; top:843px; width:420px">New compared with ATT-CR</p>
+<p class="lab" style="left:620px; top:843px; width:640px">Dashed line: M, resized to each scale</p>
+<p class="note" style="left:1340px; top:640px; width:452px"><b>Size:</b> 7.53M active parameters, against 6.94M in ATT-CR.</p>
+<p class="note" style="left:1340px; top:740px; width:452px"><b>Other differences:</b> decoder width, resizing layers, attention kernels, input scaling.</p>
+<p class="foot">Innovations</p>
+<p class="num">7</p>
+<aside>[45 seconds]
+This is C2, our final architecture; the dark boxes are new. Optical and radar now have separate encoders. The optical side keeps triangular attention blocks, and the radar side is light, with one convolutional block per scale. A small two-layer network looks only at the cloudy image and produces M, a cloud score for every pixel. At each scale, a gated module takes optical features, radar features and M, and blends them. The fused features go to the decoder, and the cloudy image is added back, as in ATT-CR. Some other layers also differ, such as decoder width and resizing, so going from ATT-CR to B doesn’t isolate the separate encoders.</aside>
+</section>

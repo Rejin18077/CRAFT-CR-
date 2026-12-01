@@ -1,0 +1,20 @@
+<section id="baseline-results">
+<h2>Retrained on our split, ATT-CR is the stronger baseline</h2>
+<div style="position:absolute; left:128px; top:236px; width:1664px">
+<table>
+<tr class="head"><th style="width:29%">Reference</th><th style="width:17%">Inputs</th><th style="width:11%; text-align:right">Params</th><th style="width:10%; text-align:right">Val MAE</th><th style="width:11%; text-align:right">Test MAE</th><th style="width:8%; text-align:right">PSNR</th><th style="width:7%; text-align:right">SAM</th><th style="width:7%; text-align:right">SSIM</th></tr>
+<tr class="ours"><td>ATT-CR (A1)</td><td>Optical + radar</td><td>6.94M</td><td>0.0522</td><td>0.0433</td><td>25.36</td><td>9.74</td><td>0.786</td></tr>
+<tr><td>CR-Former-L, 13 bands</td><td>Optical only</td><td>26.16M</td><td>0.0538</td><td>0.0540</td><td>23.75</td><td>14.48</td><td>0.565</td></tr>
+<tr><td>One fixed image</td><td>None</td><td>−</td><td>0.0415</td><td>0.0494</td><td>−</td><td>−</td><td>−</td></tr>
+<tr><td>Cloudy input, unchanged</td><td>−</td><td>−</td><td>0.0977</td><td>0.1101</td><td>−</td><td>−</td><td>−</td></tr>
+</table>
+</div>
+<p class="note" style="left:128px; top:570px; width:800px"><b>Same setup for both models:</b> 512 training triplets, seed 42, 20 epochs, L1, AdamW at 1e-4, best validation epoch.</p>
+<p class="note" style="left:128px; top:730px; width:800px"><b>Fixed image:</b> the training set’s median reflectance per band, used as the answer for every input.</p>
+<p class="note" style="left:992px; top:570px; width:800px"><b>Room to improve:</b> ATT-CR beats the fixed image by 12% on test, and loses to it on validation.</p>
+<p class="note" style="left:992px; top:730px; width:800px"><b>Published ATT-CR MAE is 0.024,</b> trained on 114,325 pairs and tested on 7,893. It isn’t comparable with our split.</p>
+<p class="foot">Baseline. PSNR, SAM and SSIM are on test. Lower MAE and SAM are better.</p>
+<p class="num">5</p>
+<aside>[25 seconds]
+We retrained two published architectures on our split with one recipe. ATT-CR reaches a test error of 0.0433. CR-Former-L, adapted to thirteen bands and without radar, reaches 0.0540. ATT-CR is only 12 percent better than predicting one fixed image for every input, so there’s room to improve. The published 0.024 used over two hundred times more training data.</aside>
+</section>

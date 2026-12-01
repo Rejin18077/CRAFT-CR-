@@ -1,0 +1,24 @@
+<section id="baseline-math">
+<h2>Inside ATT-CR: triangular attention, feature gate, L1 loss</h2>
+<div class="card" style="left:128px; top:236px; width:816px; height:640px">
+<h3>Triangular attention (TAN)</h3>
+<img src="/_blob/ff7436aa358b1e16035bc4129f221581" alt="Lower output at i equals phi of Q i times the sum over j up to i of phi K j transpose V j, divided by phi of Q i times the sum over j up to i of phi K j transpose" style="width:357px; height:140px; object-fit:contain">
+<img src="/_blob/beb809afb4c55d960086721e2648e78f" alt="Upper output at i, the same expression with the sums taken over j from i onward" style="width:346px; height:140px; object-fit:contain">
+<p>φ(x) = ELU(x) + 1. Half the heads attend to earlier pixels, half to later pixels.</p>
+<p>The cost stays linear in pixels. Triangular maps keep full rank, which plain linear attention loses.</p>
+</div>
+<div class="card" style="left:976px; top:236px; width:816px; height:292px">
+<h3>Feature selection gate (FSGM)</h3>
+<img src="/_blob/b1a702b6ee1834474207ccbd0dafa9f3" alt="X hat equals FSGM of X, multiplied elementwise with the projection of the concatenated attention outputs H 1 to H s" style="width:660px; height:64px; object-fit:contain">
+<p>Reweights attention outputs from every kernel size, to suppress cloud-affected features.</p>
+</div>
+<div class="card" style="left:976px; top:560px; width:816px; height:316px">
+<h3>Loss: L1 on all 13 bands</h3>
+<img src="/_blob/d09f1db1373488669584876eb29258db" alt="Loss equals the sum of V times the absolute difference between predicted and true Y, divided by the sum of V" style="width:227px; height:100px; object-fit:contain">
+<p>V marks valid pixels. The paper’s Eq. 21 shows squared error, but its training section and code use L1.</p>
+</div>
+<p class="foot">Baseline</p>
+<p class="num">4</p>
+<aside>[45 seconds]
+Each block has two main parts. The first is triangular attention. Full attention over 65 thousand pixels is too expensive, and plain linear attention has low rank. ATT-CR splits the heads: half look only at earlier pixels, half only at later ones. Both run in linear time, and the triangular maps keep full rank. The second part is the feature selection gate, a small convolutional network that reweights the attention output to suppress cloud-affected features. The loss is L1 over all thirteen bands. The paper’s equation shows squared error, but its training section and released code use L1, so we do too. There is no cloud-mask term.</aside>
+</section>

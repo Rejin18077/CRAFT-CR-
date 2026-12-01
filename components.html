@@ -1,0 +1,41 @@
+<section id="components">
+<h2>Only the cloud score helped on both validation and test</h2>
+<!-- zero line x=980, 24,000 px per MAE unit. Bars 34px tall. -->
+<p class="lab" style="left:128px; top:216px; width:420px"><b>Added component</b></p>
+<p class="lab" style="left:600px; top:216px; width:330px; text-align:right">lower error</p>
+<p class="lab" style="left:1030px; top:216px; width:330px">higher error</p>
+<p class="lab" style="left:1400px; top:216px; width:392px"><b>What we conclude</b></p>
+<div style="position:absolute; left:979px; top:260px; width:2px; height:560px; background:#7C8F9B"></div>
+<p class="note" style="left:128px; top:284px; width:420px"><b>ATT-CR → B</b><br>separate encoders</p>
+<div style="position:absolute; left:630px; top:284px; width:350px; height:34px; background:#1D5C9E"></div>
+<div style="position:absolute; left:980px; top:326px; width:156px; height:34px; background:#A9500B"></div>
+<p class="lab" style="left:500px; top:287px; width:120px; text-align:right">−0.0146</p>
+<p class="lab" style="left:1146px; top:329px; width:140px">+0.0065</p>
+<p class="note" style="left:1400px; top:284px; width:392px"><b>Unclear.</b> Other layers changed too.</p>
+<p class="note" style="left:128px; top:424px; width:420px"><b>B → C1</b><br>learned gate G</p>
+<div style="position:absolute; left:980px; top:424px; width:103px; height:34px; background:#1D5C9E"></div>
+<div style="position:absolute; left:826px; top:466px; width:154px; height:34px; background:#A9500B"></div>
+<p class="lab" style="left:1093px; top:427px; width:140px">+0.0043</p>
+<p class="lab" style="left:696px; top:469px; width:120px; text-align:right">−0.0064</p>
+<p class="note" style="left:1400px; top:424px; width:392px"><b>Unproven alone.</b> Mixed result.</p>
+<p class="note" style="left:128px; top:564px; width:420px"><b>C1 → C2</b><br>cloud score M</p>
+<div style="position:absolute; left:867px; top:564px; width:113px; height:34px; background:#1D5C9E"></div>
+<div style="position:absolute; left:872px; top:606px; width:108px; height:34px; background:#A9500B"></div>
+<p class="lab" style="left:737px; top:567px; width:120px; text-align:right">−0.0047</p>
+<p class="lab" style="left:742px; top:609px; width:120px; text-align:right">−0.0045</p>
+<p class="note" style="left:1400px; top:564px; width:392px"><b>Keep.</b> Better on both, for 0.006M parameters.</p>
+<p class="note" style="left:128px; top:704px; width:420px"><b>C2 → C3</b><br>reliability map R</p>
+<div style="position:absolute; left:980px; top:704px; width:240px; height:34px; background:#1D5C9E"></div>
+<div style="position:absolute; left:980px; top:746px; width:4px; height:34px; background:#A9500B"></div>
+<p class="lab" style="left:1230px; top:707px; width:140px">+0.0100</p>
+<p class="lab" style="left:994px; top:749px; width:240px">under +0.0001</p>
+<p class="note" style="left:1400px; top:704px; width:392px"><b>Drop.</b> No gain, for 0.87M parameters.</p>
+<div style="position:absolute; left:600px; top:846px; width:32px; height:28px; background:#1D5C9E"></div>
+<p class="lab" style="left:644px; top:846px; width:300px">Validation (upper bar)</p>
+<div style="position:absolute; left:980px; top:846px; width:32px; height:28px; background:#A9500B"></div>
+<p class="lab" style="left:1024px; top:846px; width:300px">Test (lower bar)</p>
+<p class="foot">Innovations. Change in MAE when each component is added, seed 42.</p>
+<p class="num">10</p>
+<aside>[35 seconds]
+This shows what each component changed. Blue is validation, orange is test, and bars to the left mean lower error. Separate encoders helped validation but hurt test, and other layers changed too. The gate alone was mixed. The cloud score lowered error on both, by about 0.0045, for six thousand parameters, so we keep it. The reliability map made validation worse and left test unchanged, for 0.87 million parameters, so we drop it.</aside>
+</section>

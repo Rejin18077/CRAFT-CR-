@@ -1,0 +1,24 @@
+<section id="dataset">
+<h2>768 triplets from SEN12MS-CR, split by scene</h2>
+<div style="position:absolute; left:128px; top:236px; width:960px">
+<table>
+<tr class="head"><th style="width:28%">Split</th><th style="width:18%; text-align:right">Triplets</th><th style="width:16%; text-align:right">Scenes</th><th style="width:38%; text-align:right">Cloudy-input MAE</th></tr>
+<tr><td>Training</td><td>512</td><td>16</td><td>0.151</td></tr>
+<tr><td>Validation</td><td>128</td><td>8</td><td>0.098</td></tr>
+<tr><td>Test</td><td>128</td><td>4</td><td>0.110</td></tr>
+</table>
+</div>
+<p class="note" style="left:128px; top:520px; width:960px"><b>One triplet:</b> cloudy Sentinel-2 (13 bands), Sentinel-1 radar (2 channels) and clear Sentinel-2 (13 bands), all 256 × 256 pixels.</p>
+<p class="note" style="left:128px; top:632px; width:960px"><b>Pretraining:</b> none. Every model we trained starts from random weights.</p>
+<p class="note" style="left:128px; top:744px; width:960px"><b>Scale:</b> our training set is 0.4% of the 114,325 pairs used to train the published ATT-CR.</p>
+<div class="card" style="left:1152px; top:236px; width:640px">
+<h3>What we noticed</h3>
+<p>Four of the 16 training scenes supply 75% of the training patches.</p>
+<p>The splits differ in brightness: mean clear reflectance is 0.205 in training, 0.135 in validation and 0.162 in test.</p>
+<p>No cloud masks are used, so any cloud cue has to be learned.</p>
+</div>
+<p class="foot">Dataset</p>
+<p class="num">2</p>
+<aside>[30 seconds]
+We use 768 matched triplets from a SEN12MS-CR mirror: 512 for training, 128 for validation and 128 for test. The 28 scenes are split so that no scene appears twice. There’s no pretraining. Two observations matter later. Four scenes supply three quarters of the training patches, and the splits differ in brightness. There are also no cloud masks, so the network has to learn its own cloud cue.</aside>
+</section>

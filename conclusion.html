@@ -1,0 +1,17 @@
+<section id="conclusion" class="darkslide">
+<h2>What we found, and what limits it</h2>
+<h3 style="position:absolute; left:128px; top:240px; width:780px; color:#B9CBD6">What we found</h3>
+<p class="note" style="left:128px; top:300px; width:780px"><b>C2 is our final model:</b> separate encoders, a gate at three scales and a learned cloud score.</p>
+<p class="note" style="left:128px; top:420px; width:780px"><b>It beats both baselines on our test set:</b> MAE 0.0389, against 0.0433 for ATT-CR and 0.0540 for CR-Former-L.</p>
+<p class="note" style="left:128px; top:540px; width:780px"><b>The cloud score is the useful part.</b> The reliability map we first proposed didn’t help.</p>
+<div style="position:absolute; left:959px; top:248px; width:2px; height:560px; background:#465763"></div>
+<h3 style="position:absolute; left:1012px; top:240px; width:780px; color:#B9CBD6">What limits it</h3>
+<p class="note" style="left:1012px; top:300px; width:780px"><b>One seed.</b> Two CR-Former-L runs (GPU and CPU) differed by 0.006 on test, more than C2’s 0.0044 lead over ATT-CR.</p>
+<p class="note" style="left:1012px; top:460px; width:780px"><b>Little data.</b> 512 training triplets and four test scenes. Thick cloud isn’t recovered.</p>
+<p class="note" style="left:1012px; top:580px; width:780px"><b>Uneven baselines.</b> CR-Former-L had no radar, and neither baseline used its published schedule.</p>
+<p class="note" style="left:128px; top:756px; width:780px"><b>Next:</b> more seeds, more SEN12MS-CR data, and cloud masks to check what M learns.</p>
+<p class="foot">Innovations</p>
+<p class="num">12</p>
+<aside>[25 seconds]
+To conclude: C2 beats both baselines on our test set, and the cloud score is the useful part. The main limit is one seed on a small dataset. Two CR-Former runs differed by more than C2’s lead over ATT-CR, so we call this promising, not settled. Next we’d add seeds, data and cloud masks. Thank you.</aside>
+</section>

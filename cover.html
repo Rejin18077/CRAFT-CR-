@@ -1,0 +1,23 @@
+<section id="cover" class="darkslide">
+<h1>CRAFT-CR: cloud removal with gated radar and optical fusion</h1>
+<p style="position:absolute; left:128px; top:318px; width:1664px; font-size:28px; color:#B9CBD6">[Team names]</p>
+<p class="lab" style="left:128px; top:402px; width:360px; color:#EEF3F6"><b>Input 1:</b> cloudy optical</p>
+<p class="lab" style="left:548px; top:402px; width:360px; color:#EEF3F6"><b>Input 2:</b> radar (SAR)</p>
+<p class="lab" style="left:1432px; top:402px; width:360px; color:#EEF3F6"><b>Target:</b> clear optical</p>
+<img src="/_blob/d38dbbb7fb77f5cbf2fc24a5f79f0f5f" alt="Cloudy Sentinel-2 image of a brown hillside, half covered by white cloud" style="position:absolute; left:128px; top:444px; width:360px; height:360px; object-fit:cover">
+<img src="/_blob/54ec065f5a58d04efa417989cf27574d" alt="Grey Sentinel-1 radar image of the same hillside, with no cloud visible" style="position:absolute; left:548px; top:444px; width:360px; height:360px; object-fit:cover">
+<img src="/_blob/0005cf418eab320fafd78727777dfe6f" alt="Clear Sentinel-2 image of the same hillside" style="position:absolute; left:1432px; top:444px; width:360px; height:360px; object-fit:cover">
+<div class="box" style="left:1010px; top:562px; width:320px; height:124px; background:#EEF3F6">
+<p class="bt" style="color:#11212D">CRAFT-CR</p>
+<p class="bs" style="color:#11212D">predicts a correction</p>
+</div>
+<x-connector x1="918" y1="624" x2="1004" y2="624" style="color:#EEF3F6; border-width:4px"></x-connector>
+<x-connector x1="1336" y1="624" x2="1424" y2="624" style="color:#EEF3F6; border-width:4px"></x-connector>
+<p class="lab" style="left:128px; top:820px; width:400px; color:#EEF3F6">Sentinel-2, 13 × 256 × 256</p>
+<p class="lab" style="left:548px; top:820px; width:400px; color:#EEF3F6">Sentinel-1, 2 × 256 × 256</p>
+<p class="lab" style="left:1432px; top:820px; width:400px; color:#EEF3F6">Sentinel-2, 13 × 256 × 256</p>
+<p class="foot">Introduction</p>
+<p class="num">1</p>
+<aside>[30 seconds]
+Our model takes two inputs of the same place: a cloudy Sentinel-2 image with thirteen bands, and a Sentinel-1 radar image with two channels. The target is the same thirteen optical bands without cloud. The network predicts a correction, which is added to the cloudy image. Radar passes through cloud but doesn’t measure colour. So the question we study is where the network should use each sensor.</aside>
+</section>

@@ -1,0 +1,11 @@
+<section id="baseline-arch">
+<h2>ATT-CR mixes radar and cloudy pixels in its first layer</h2>
+<img src="/_blob/07fd09f4e1f466994f601b237ad8c583" alt="ATT-CR architecture. Panel a: a five-stage encoder and decoder with skip connections, where the cloudy input is added back to the predicted residual. Panel b: the adaptive triangular attention module. Panel c: triangular attention with multi-scale tokens and lower and upper triangular heads. Panel d: the feature selection gate, a 1 by 1, a 3 by 3 and a 1 by 1 convolution with LeakyReLU between them." style="position:absolute; left:128px; top:216px; width:1340px; height:660px; object-fit:contain; background:#FFFFFF">
+<p class="note" style="left:1504px; top:228px; width:288px"><b>In our runs:</b> 13 optical and 2 radar bands in, 13 bands out. The figure shows RGB.</p>
+<p class="note" style="left:1504px; top:462px; width:288px"><b>Size:</b> 1, 2, 8, 2, 1 blocks, C = 48, 6.94M parameters.</p>
+<p class="note" style="left:1504px; top:658px; width:288px"><b>The gap:</b> the first 3×3 conv mixes both sensors, so nothing chooses between them.</p>
+<p class="foot">Baseline. Figure: Wu et al., ATT-CR, IEEE JSTARS 18, 2025, Fig. 2 (CC BY 4.0).</p>
+<p class="num">3</p>
+<aside>[50 seconds]
+Our baseline is ATT-CR, the adaptive triangular transformer from 2025. It reports the best SEN12MS-CR scores in its comparison. Panel (a) is the whole network. The figure shows three-band images; in our runs, thirteen optical and two radar bands are stacked, and the first convolution mixes them. Stages one to three are the encoder, with one, two and eight transformer blocks. Stages four and five decode, using skip connections. The last convolution predicts a correction, and the cloudy image is added back. Panel (b) is the attention module inside each block, which we cover next. The gap we saw is at the start: after the first layer, radar and cloudy pixels are already mixed, and nothing explicitly chooses between the two sensors.</aside>
+</section>
