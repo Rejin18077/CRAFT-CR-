@@ -1,0 +1,64 @@
+{
+  "checkpoint": "outputs/c3_followup/seed_123/best.pt",
+  "groups": {
+    "checkpoint_selection": {
+      "n": 16,
+      "scenes": 4,
+      "improved_vs_input_count": 13,
+      "mae": 0.06216658349148929,
+      "input_mae": 0.12392703839577734,
+      "output_change_mae": 0.10945852380245924,
+      "rmse": 0.0720858214422948,
+      "psnr": 23.959740687531642,
+      "sam_degrees": 18.454447865486145,
+      "score_mean": 0.6283714286983013,
+      "detector_score_mean": 0.834472625516355,
+      "score_pearson_vs_unverified_detector": 0.3194691089386971,
+      "band_mae": {
+        "B01": 0.04560422175563872,
+        "B02": 0.05017098237294704,
+        "B03": 0.04491857858374715,
+        "B04": 0.060712743492331356,
+        "B05": 0.06109802331775427,
+        "B06": 0.06628117390209809,
+        "B07": 0.07219507417175919,
+        "B08": 0.07192060363013297,
+        "B8A": 0.07862260984256864,
+        "B09": 0.05907907319488004,
+        "B10": 0.03296880483685527,
+        "B11": 0.0906783330719918,
+        "B12": 0.0739153673639521
+      }
+    },
+    "new_scene_holdout": {
+      "n": 32,
+      "scenes": 4,
+      "improved_vs_input_count": 26,
+      "mae": 0.042491294734645635,
+      "input_mae": 0.08347157380194403,
+      "output_change_mae": 0.07551126566249877,
+      "rmse": 0.054387120096429646,
+      "psnr": 25.827249736184854,
+      "sam_degrees": 13.810294345021248,
+      "score_mean": 0.5999250505119562,
+      "detector_score_mean": 0.5990370445651934,
+      "score_pearson_vs_unverified_detector": 0.3613108406057711,
+      "band_mae": {
+        "B01": 0.03673152232659049,
+        "B02": 0.03357005633006338,
+        "B03": 0.028933055262314156,
+        "B04": 0.03315432037925348,
+        "B05": 0.03598900153883733,
+        "B06": 0.04670715209795162,
+        "B07": 0.0527606176037807,
+        "B08": 0.05874858901370317,
+        "B8A": 0.06019596703117713,
+        "B09": 0.04768452845746651,
+        "B10": 0.020688907126896083,
+        "B11": 0.05416065524332225,
+        "B12": 0.043062450393335894
+      }
+    }
+  },
+  "warning": "Only finite data verified. CRS, geographic overlap, registration, band ordering and nodata are not independently verified. Detector scores and score correlations are uncalibrated, unverified proxies; no cloud-only metric or benchmark claim."
+}

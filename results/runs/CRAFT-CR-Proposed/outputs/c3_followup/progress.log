@@ -1,0 +1,84 @@
+Preparing proposed C3 analysis and repeat training; awaiting GPU job.
+
+=== Independent cloud detector: provisional scores only ===
+Cloud proxy 8/48
+Cloud proxy 16/48
+Cloud proxy 24/48
+Cloud proxy 32/48
+Cloud proxy 40/48
+Cloud proxy 48/48
+=== Provisional cloud detector scores complete; no masks treated as ground truth ===
+
+=== Evaluating the saved C3 pilot checkpoint ===
+Evaluated 8/48 samples: saved_pilot
+Evaluated 16/48 samples: saved_pilot
+Evaluated 24/48 samples: saved_pilot
+Evaluated 32/48 samples: saved_pilot
+Evaluated 40/48 samples: saved_pilot
+Evaluated 48/48 samples: saved_pilot
+
+=== C3 from scratch: seed 123, 10 epochs ===
+epoch 1: train L1=0.078683, validation L1=0.096719
+epoch 2: train L1=0.065515, validation L1=0.090834
+epoch 3: train L1=0.067157, validation L1=0.091406
+epoch 4: train L1=0.063299, validation L1=0.074229
+epoch 5: train L1=0.056195, validation L1=0.074244
+epoch 6: train L1=0.048563, validation L1=0.072811
+epoch 7: train L1=0.048035, validation L1=0.067790
+epoch 8: train L1=0.042390, validation L1=0.066638
+epoch 9: train L1=0.044471, validation L1=0.062167
+epoch 10: train L1=0.039265, validation L1=0.062366
+
+=== Evaluating seed 123 ===
+Evaluated 8/48 samples: seed_123_eval
+Evaluated 16/48 samples: seed_123_eval
+Evaluated 24/48 samples: seed_123_eval
+Evaluated 32/48 samples: seed_123_eval
+Evaluated 40/48 samples: seed_123_eval
+Evaluated 48/48 samples: seed_123_eval
+
+=== C3 from scratch: seed 2024, 10 epochs ===
+epoch 1: train L1=0.081610, validation L1=0.106774
+epoch 2: train L1=0.056057, validation L1=0.079583
+epoch 3: train L1=0.062236, validation L1=0.069831
+epoch 4: train L1=0.047388, validation L1=0.079328
+epoch 5: train L1=0.047431, validation L1=0.074030
+epoch 6: train L1=0.044502, validation L1=0.066403
+epoch 7: train L1=0.039309, validation L1=0.060515
+epoch 8: train L1=0.042257, validation L1=0.060869
+epoch 9: train L1=0.043253, validation L1=0.062667
+epoch 10: train L1=0.039839, validation L1=0.058634
+
+=== Evaluating seed 2024 ===
+Evaluated 8/48 samples: seed_2024_eval
+Evaluated 16/48 samples: seed_2024_eval
+Evaluated 24/48 samples: seed_2024_eval
+Evaluated 32/48 samples: seed_2024_eval
+Evaluated 40/48 samples: seed_2024_eval
+Evaluated 48/48 samples: seed_2024_eval
+Report: /scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/reports/c3_followup.md
+
+=== C3 analysis and repeat training complete ===
+
+=== Final C3 diagnostics, including unchanged-input comparison ===
+Evaluated 8/48 samples: saved_pilot
+Evaluated 16/48 samples: saved_pilot
+Evaluated 24/48 samples: saved_pilot
+Evaluated 32/48 samples: saved_pilot
+Evaluated 40/48 samples: saved_pilot
+Evaluated 48/48 samples: saved_pilot
+Evaluated 8/48 samples: seed_123_eval
+Evaluated 16/48 samples: seed_123_eval
+Evaluated 24/48 samples: seed_123_eval
+Evaluated 32/48 samples: seed_123_eval
+Evaluated 40/48 samples: seed_123_eval
+Evaluated 48/48 samples: seed_123_eval
+Evaluated 8/48 samples: seed_2024_eval
+Evaluated 16/48 samples: seed_2024_eval
+Evaluated 24/48 samples: seed_2024_eval
+Evaluated 32/48 samples: seed_2024_eval
+Evaluated 40/48 samples: seed_2024_eval
+Evaluated 48/48 samples: seed_2024_eval
+Report: /scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/reports/c3_followup.md
+
+=== Final C3 report and diagnostics complete ===

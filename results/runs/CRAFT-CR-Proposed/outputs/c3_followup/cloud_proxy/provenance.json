@@ -1,0 +1,13 @@
+{
+  "detector": "Sentinel Hub s2cloudless",
+  "source": "https://github.com/sentinel-hub/sentinel2-cloud-detector",
+  "license": "CC BY-SA 4.0",
+  "input": "cloudy S2 only; 13 bands /10000; original scene metadata unavailable",
+  "params": {
+    "threshold": 0.4,
+    "average_over": 4,
+    "dilation_size": 2,
+    "all_bands": true
+  },
+  "warning": "Independent algorithm is not ground truth. Masks have not been visually or independently verified; predictions may be wrong. Not used for training, hyperparameter selection, or definitive cloud-region metrics."
+}

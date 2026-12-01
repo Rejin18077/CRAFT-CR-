@@ -1,0 +1,35 @@
+{
+  "checkpoint": "checkpoints/c3_pilot_best.pt",
+  "groups": {
+    "checkpoint_selection": {
+      "n": 64,
+      "scenes": 4,
+      "improved_vs_input_count": 42,
+      "mae": 0.049208279175218195,
+      "input_mae": 0.09026192708552117,
+      "output_change_mae": 0.07550442818319425,
+      "rmse": 0.0622511094151462,
+      "psnr": 25.134407692171504,
+      "sam_degrees": 13.983969945460558,
+      "score_mean": 0.5640349658206105,
+      "detector_score_mean": null,
+      "score_pearson_vs_unverified_detector": null,
+      "band_mae": {
+        "B01": 0.03460569524759194,
+        "B02": 0.0335104509285884,
+        "B03": 0.031339059307356365,
+        "B04": 0.039647858575335704,
+        "B05": 0.04151666931284126,
+        "B06": 0.055350753595121205,
+        "B07": 0.05942462258099113,
+        "B08": 0.06394842703593895,
+        "B8A": 0.06818729510996491,
+        "B09": 0.06256974399730098,
+        "B10": 0.02215568477549823,
+        "B11": 0.0714727466693148,
+        "B12": 0.05597862112335861
+      }
+    }
+  },
+  "warning": "Only finite data verified. CRS, geographic overlap, registration, band ordering and nodata are not independently verified. Detector scores and score correlations are uncalibrated, unverified proxies; no cloud-only metric or benchmark claim."
+}

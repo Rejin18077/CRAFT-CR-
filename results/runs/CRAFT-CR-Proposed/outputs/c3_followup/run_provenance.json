@@ -1,0 +1,26 @@
+{
+  "python": "3.9.21 (main, Feb 10 2025, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-5)]",
+  "platform": "Linux-5.14.0-611.13.1_lustre.el9.x86_64-x86_64-with-glibc2.34",
+  "torch": "2.8.0+cu128",
+  "cuda_build": "12.8",
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "epochs": 10,
+  "crop_size": 64,
+  "data_selection": "64 train, 16 checkpoint-selection validation, 32 new-scene heldout",
+  "cloud_detector": "s2cloudless 1.7.3, unverified proxy only",
+  "file_sha256": {
+    "src/craft_cr/models.py": "6f2758715e943e1d242e78e6af48cbd6bbca046bc66aa06991dbca6ae767c46f",
+    "src/craft_cr/blocks.py": "8dbfb39b616e7e430500c006b5f0a1d146f56d182c280a32f916a6f75e591497",
+    "src/craft_cr/attention.py": "c98f73709c9c6985e280cf8fa96a6183fc990cdf170b316b6f261219de978d66",
+    "scripts/train.py": "92087803866b9b0c4523f5a6fdfd14e03b23ece3e7f64d37eb656ed9a4783ed7",
+    "scripts/evaluate_c3.py": "024d17054015494e3f81c5457d5a9c22090599f4d2c121645823cfa71c091a17",
+    "data/training_manifest.csv": "625ffac12d16fa1c75de98a6e3daee1b5540286127887138924cfb1b4c78afc7",
+    "data/expanded_validation/manifest.csv": "2b7e9ce91ee1435eba92bfea675c837d13b74c18869b0d70c8ce3275d2298c36",
+    "checkpoints/c3_pilot_best.pt": "cf220e8c747f644e9079ab7d4c3899ffb20c411d730e971e31af00b3a091115e"
+  },
+  "notes": "Only scene IDs are separated; geographic separation and original raster metadata not independently verified. Data references to original project are read-only."
+}

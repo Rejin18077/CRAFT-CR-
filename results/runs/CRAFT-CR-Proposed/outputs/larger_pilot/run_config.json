@@ -1,0 +1,11 @@
+{
+  "manifest": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/manifest.csv",
+  "manifest_sha256": "51cf897542d2d11292e3edb15f0e6e3e066ecae113a1a07411767b702cc9ea11",
+  "crop_size": 64,
+  "seed": 42,
+  "model_config": {},
+  "preservation": false,
+  "initial_weights": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/checkpoints/c3_pilot_best.pt",
+  "initial_weights_sha256": "cf220e8c747f644e9079ab7d4c3899ffb20c411d730e971e31af00b3a091115e",
+  "optimizer": "new AdamW, lr=1e-4, weight_decay=1e-4"
+}
