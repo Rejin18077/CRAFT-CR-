@@ -1,0 +1,62 @@
+{
+  "experiment_ready": true,
+  "mode": "phase2b_mirror",
+  "model": "C2",
+  "train_manifest": "data/phase2b_prepared/train_manifest.csv",
+  "val_manifest": "data/phase2b_prepared/val_manifest.csv",
+  "test_manifest": "data/phase2b_prepared/test_manifest.csv",
+  "expected_counts": {
+    "train": 512,
+    "val": 128,
+    "test": 128
+  },
+  "crop_size": 256,
+  "input_mask_policy": "none",
+  "single_scale_projection": "legacy_v1",
+  "augment": true,
+  "seed": 42,
+  "channels": 48,
+  "blocks": [
+    1,
+    2,
+    8,
+    2,
+    1
+  ],
+  "heads": [
+    2,
+    2,
+    8,
+    2,
+    2
+  ],
+  "scales": [
+    3,
+    5
+  ],
+  "official_root": "external/ATT-CR",
+  "official_weights": null,
+  "data_caveat": "Reserved mirror subset, not an official benchmark; geography, registration, band order and nodata remain unverified. GPU checks and common training settings pending.",
+  "prior_use_inventory": "data/phase2b_draft/sample_inventory.csv",
+  "manifest_freeze": "data/phase2b_prepared/manifest_freeze.json",
+  "device": "cuda",
+  "output_dir": "outputs/phase4_v1/C2_seed42",
+  "preserve": false,
+  "batch_size": 1,
+  "accumulate_steps": 2,
+  "epochs": 20,
+  "fixed_budget": true,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "milestones": [
+    10,
+    16
+  ],
+  "lr_gamma": 0.5,
+  "amp": false,
+  "workers": 0,
+  "threads": 2,
+  "loss_weights": {},
+  "gradient_clip": 5.0,
+  "progress_every": 32
+}
