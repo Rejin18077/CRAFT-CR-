@@ -1,0 +1,11 @@
+seed: 42
+mode: pilot
+model: A1
+manifest: null
+official_root: external/ATT-CR
+official_weights: null
+batch_size: 1
+epochs: 20
+learning_rate: 0.0006
+device: cuda
+output_dir: outputs/attcr_baseline
