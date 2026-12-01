@@ -1,0 +1,146 @@
+[
+  {
+    "id": "summer_25_p100",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p100.npz",
+    "sha256": "30e32b028b3bbab62c8f02c56d342c571b215b53d23ebd3da51cd88e4525ba52",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p109",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p109.npz",
+    "sha256": "2cf8636b41bb7fc240aa482f726310386c25ac26eeaa36bcbeaca0323db044f5",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p118",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p118.npz",
+    "sha256": "a75b4513dcd123e8b1bb9054e730ceb6d26091399049e5c296e0b0cda9a711e2",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p131",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p131.npz",
+    "sha256": "2c041d512d6aec0128564b1cae2af0013d98a7388a1586ca0f143abaaebfa586",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p140",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p140.npz",
+    "sha256": "d06ea2a11b0f2620a13b312cbd489af34c0d7a38146f7c6121081d2f3c38085f",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p149",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p149.npz",
+    "sha256": "78b17b81e3f501672d61416486cf8af13dd8c1ba86239fec9715bc999ea78c9a",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p163",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p163.npz",
+    "sha256": "8262546e8eafa1a2f1637ad6440c90c3e49e82b336059d2e32e19df0c7b71ee9",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p172",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p172.npz",
+    "sha256": "5f8396bdd6d9a79742a9c2e23e95adecb4f97000e532d1ba80c104958d1ea54c",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p911",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p911.npz",
+    "sha256": "47ab480a159760dd51a2e59fb33a14581d9b9d0a855614ae2023a1252c06e2fa",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p916",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p916.npz",
+    "sha256": "a71ad7afe970d329f32f104cc0d34f7a99a56eed582809c7e5f3fd85ec0fe07e",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p921",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p921.npz",
+    "sha256": "35a7d831195b4fa3aa153d26bd5e507068004b72a5f8449389b6a128ea4c99c9",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p926",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p926.npz",
+    "sha256": "d17210932427d098b9be8205b2d2f8b61e91733d0e3fa6b598f2d5f901b9efb7",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p932",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p932.npz",
+    "sha256": "84a709ee9ecc6e18a48fc744b100b351d99af57137600eff0b7dbf47ab67f3c7",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p937",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p937.npz",
+    "sha256": "f6cd82b208e5a4f94003877dacf510ed0c7364eb78f415a1be3f57d7a0516089",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p941",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p941.npz",
+    "sha256": "569bb9c26aafaaaa63991f6920b83c2f4c3237056fb5f231bb48d868b5011bd1",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  },
+  {
+    "id": "summer_25_p99",
+    "roi": "summer:25",
+    "split": "train",
+    "season": "summer",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/summer_25_p99.npz",
+    "sha256": "d63495c8f0475b9138cc9efad821928bc2843f8dba9c4f8a2385e1881d204ed2",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/summer/scene_25.parquet"
+  }
+]

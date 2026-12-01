@@ -1,0 +1,146 @@
+[
+  {
+    "id": "spring_21_p110",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p110.npz",
+    "sha256": "f594e1e04435bc8f11167ce8b027e85310a8ff3e2bb494834ac80d012c411c7b",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p119",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p119.npz",
+    "sha256": "fc161a1c65546c7475947bae659aced8c8946d60a4d90ce454da1b3e029a97d1",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p145",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p145.npz",
+    "sha256": "2125fd543221c05171253ccac35db1f4be3e7aed3677b14f7a28bc8e18f225ea",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p154",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p154.npz",
+    "sha256": "42cf0f558d46571229691ebba5d6055cb8876b843942f8fe681a41ce97eecbfb",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p180",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p180.npz",
+    "sha256": "23c9f9c99c433f2a4ae68f1e2b25bcac25b64d4668bf7361606b0191990eb13f",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p206",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p206.npz",
+    "sha256": "d6bca3cee03fca64275e1968c468870cef0719a105e7793489a4b924966cae73",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p215",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p215.npz",
+    "sha256": "9c76e9f301db67080691192ee07b77f1cbeea21e5d6cc436675cc283c3ac66b1",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p242",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p242.npz",
+    "sha256": "b064c0f26a9164b6a418d3a22188423d801d6086960a741de89fcbbd985f8dfb",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p877",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p877.npz",
+    "sha256": "ebfa0b565b7fe054078450925c5669f33997a1f3567429fb410cf373ff6858ad",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p884",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p884.npz",
+    "sha256": "c296bb2bd07dc91aa5a58910b654799552c264f7b2ad416db454aae879ac43d0",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p892",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p892.npz",
+    "sha256": "295585b892c6c77ac299a0f17fd36d5d4b36ada0a62ae69adbf191da85c58d66",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p902",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p902.npz",
+    "sha256": "a9f7008c905c58edc43ced7f80c6cd52ef5b8acba0b794dfc41fcbd2c78559e1",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p910",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p910.npz",
+    "sha256": "0ae699f04135fadfa8c781a69d0a0857961ef3fd68f924807a863d28bed019db",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p919",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p919.npz",
+    "sha256": "6f2365f3a1eb2b1dee5df7914baf4769d3418b1beaae8f22f570b585e0a6d920",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p927",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p927.npz",
+    "sha256": "e0240c9e5adb298dda013b245c4dc37fa69345144d3397be2af6fde7b9842091",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  },
+  {
+    "id": "spring_21_p959",
+    "roi": "spring:21",
+    "split": "val",
+    "season": "spring",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/spring_21_p959.npz",
+    "sha256": "ffacb241b52a7c40f5905ee6e02bab6b37c0b9d4dac8839dcb5396049f86bcdc",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/spring/scene_21.parquet"
+  }
+]

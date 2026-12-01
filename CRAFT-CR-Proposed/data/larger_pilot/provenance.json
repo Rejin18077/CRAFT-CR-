@@ -1,0 +1,23 @@
+{
+  "revision": "67cc2d43724a15167c050dd3060ede0e52d71e55",
+  "sources": {
+    "train": {
+      "spring": 9,
+      "summer": 25,
+      "fall": 11,
+      "winter": 47
+    },
+    "val": {
+      "spring": 21,
+      "summer": 27,
+      "fall": 14,
+      "winter": 49
+    }
+  },
+  "sampling": "Up to 8 evenly spaced rows from each of first and last parquet row groups per new scene; 64 existing pilot training samples included. Sampling is not statistically representative.",
+  "counts": {
+    "train": 128,
+    "val": 64
+  },
+  "warning": "Author training scene IDs disjoint; geospatial independence and original GeoTIFF alignment, band order, SAR units and nodata not independently verified. New validation has not been used to select pilot checkpoints; original official val/test untouched. Mirror only, no full dataset claims."
+}

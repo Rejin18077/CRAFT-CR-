@@ -1,0 +1,146 @@
+[
+  {
+    "id": "winter_49_p100",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p100.npz",
+    "sha256": "47d6701334f69d276b7786e65bebf22d3ff4af1fcf07175692b8cf09cfc1bcaa",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p109",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p109.npz",
+    "sha256": "48f47169eb9b8e62c6c156f92d8ff4ff907194b60f61c620f7e429116dec34fc",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p119",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p119.npz",
+    "sha256": "e26ede6f8cbb6ebfeed65a04612f79014f05030eff2d5725ae3f57dd4092ccc4",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p131",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p131.npz",
+    "sha256": "d9d20838a3580c1495a81d337f69ae5edb2faa08022146a461054dd7c7a29dfa",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p140",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p140.npz",
+    "sha256": "3ed0912729460fc914f699423ec9da5c9bf8c75fb37b325b94c7fa727fa22a35",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p150",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p150.npz",
+    "sha256": "bb7e81aa3aae6b14f8918528e889e9aace09dbb1066c321240bc97866cfe2938",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p161",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p161.npz",
+    "sha256": "2700cae4fc9be39e3db4e1072bf98a4edfcf441479ea1529b64cc7543585e006",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p170",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p170.npz",
+    "sha256": "c9928732a1b7bbc338735928a172d0385bd2ebd4f03ef926ad6597b3d29c3229",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p807",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p807.npz",
+    "sha256": "18484362137dd54a483f68358cb4ecad653d9270f7f04a0ea344f76b78f8200b",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p810",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p810.npz",
+    "sha256": "8baa28494e38ac8d73d39a8a8d093f7cbd4ad1b55d98ff8ec18906afc3d2c2fa",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p824",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p824.npz",
+    "sha256": "31883ca4b348b8d243fd449902156f189da4dbf80cd9761440a408af46821ea9",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p828",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p828.npz",
+    "sha256": "de0fd7ae990137cb033971d41d96d2b71db96f4dbb70c8287b563c939b40f20b",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p835",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p835.npz",
+    "sha256": "42bd11427abc76837808c27dee910018b65d66540f948ecdb4a84ee622bd2f98",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p839",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p839.npz",
+    "sha256": "9fac48ca52551f7b9da87e62713c33cf31d8fed680944ac4978e779cbc391555",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p86",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p86.npz",
+    "sha256": "b017e1f018341597ab41c8641f948f232b7ecefd7a6692d98a81869d9e23172e",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  },
+  {
+    "id": "winter_49_p99",
+    "roi": "winter:49",
+    "split": "val",
+    "season": "winter",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/winter_49_p99.npz",
+    "sha256": "3cfe981c9f89e8f75a2c537cdc75d2e2d370c337c4f4121b61ede44a6f53b9af",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/winter/scene_49.parquet"
+  }
+]

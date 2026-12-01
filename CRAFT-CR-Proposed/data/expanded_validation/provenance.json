@@ -1,0 +1,16 @@
+{
+  "mirror": "https://huggingface.co/datasets/Hermanni/sen12mscr",
+  "revision": "67cc2d43724a15167c050dd3060ede0e52d71e55",
+  "author_split_source": "https://github.com/PatrickTUM/UnCRtainTS/blob/5e1f1b58e993645e765b64e10b6e9c7ff828b36f/data/dataLoader.py",
+  "new_scenes": {
+    "spring": 15,
+    "summer": 15,
+    "fall": 6,
+    "winter": 42
+  },
+  "counts": {
+    "checkpoint_selection": 16,
+    "new_scene_holdout": 32
+  },
+  "limitations": "Scene IDs are disjoint but geographic independence, CRS, registration, SAR metadata and valid masks are not verified. Mirror preserves neither CRS nor original nodata metadata. No untouched official validation or test split used. The 16 original validation crops selected the checkpoint; only the 32 new-scene crops were not used in its selection."
+}

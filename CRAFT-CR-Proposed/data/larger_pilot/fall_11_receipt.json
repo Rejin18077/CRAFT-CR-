@@ -1,0 +1,146 @@
+[
+  {
+    "id": "fall_11_p100",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p100.npz",
+    "sha256": "e64620e7a3c4f88049906e9daaa1186321c3e4ef02163571a9f150e5da93cce9",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p109",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p109.npz",
+    "sha256": "58fb705d6467d75c84cb2a9b2550940e1511a76016f1e2a6b50bf0770a63c902",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p123",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p123.npz",
+    "sha256": "a9dded050c6f762b907d0a77d8843a94e2459e14678cc065b3f8e99e1422064b",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p137",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p137.npz",
+    "sha256": "10b5f36b532e026ee98f34b663b5d6ba3bfb4f25d3d4f4a61776a1393717b4b7",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p154",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p154.npz",
+    "sha256": "d6dde44ea44e00be4ad6a299fdedbb05fe654ede51e6e9bb80fad6bc34a86cad",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p165",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p165.npz",
+    "sha256": "62f77065c73dca17879f53975a1fbbcc4fcfc92a52a579cd056fead1eca42884",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p188",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p188.npz",
+    "sha256": "48d457d46043c3764c5eb1b658305995c992cb5739e3815c036a520d5c9eeb1e",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p197",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p197.npz",
+    "sha256": "d07deac177cbc0c16c4d61336133951d7671aca033f5ee707ea183f40402b014",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p813",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p813.npz",
+    "sha256": "6e82da841a097063fe3eeeaeadcf204c993b18544ebe4845d16e0361b060cd0b",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p819",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p819.npz",
+    "sha256": "69f8c13996f87d7fffb52f70319c5c25fd54424dd22656ad6f5f69789e0729a8",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p823",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p823.npz",
+    "sha256": "a370486a6095f3fff528150e9d72eb7b5f50e8c12638a42a00e749cf23fbcb0a",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p827",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p827.npz",
+    "sha256": "1df035ddf13a3ba273f7a55b79a00fa22ffc92ffd6c5717c9e0177ce20d2b86b",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p831",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p831.npz",
+    "sha256": "5061b4dacc13fc22d4d97969407b385e335d1e3740bfb21ec3395bbce51f7393",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p837",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p837.npz",
+    "sha256": "bfc6ec52cfd696b220da36456640da5bdf2041b455fd5443089f2094204eb374",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p89",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p89.npz",
+    "sha256": "cafc63c290b77ce0c06592bd0bf48bd889728c33e978b27aea5896e09492f3d0",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  },
+  {
+    "id": "fall_11_p99",
+    "roi": "fall:11",
+    "split": "train",
+    "season": "fall",
+    "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/larger_pilot/samples/fall_11_p99.npz",
+    "sha256": "b94f7cc25cab6f14922af0527071df34fccfd4e3fe0c8105078df6e6f0a44e2a",
+    "source": "https://huggingface.co/datasets/Hermanni/sen12mscr/resolve/67cc2d43724a15167c050dd3060ede0e52d71e55/fall/scene_11.parquet"
+  }
+]
