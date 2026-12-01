@@ -1,0 +1,6 @@
+# Start with common data and compute budget. Add mask-supervised loss only when
+# training masks with documented provenance exist for every training sample.
+base_config: configs/full_experiment.yaml
+output_root: outputs/full_experiment
+models: [A0, A1, B, C1, C2, C3, C4, C5, C6, C7_SAM]
+seeds: [42, 123, 2024]

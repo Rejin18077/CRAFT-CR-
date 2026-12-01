@@ -1,0 +1,4 @@
+base_config: configs/mirror_pilot.yaml
+output_root: outputs/mirror_pilot
+models: [A1, B, C1, C2, C3]
+seeds: [42]

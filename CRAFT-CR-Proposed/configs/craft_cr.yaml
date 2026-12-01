@@ -1,0 +1,7 @@
+# Full model used for the saved C3 pilot checkpoint.
+model:
+  channels: 48
+  blocks: [1, 2, 8, 2, 1]
+  heads: [2, 2, 8, 2, 2]
+  scales: [3, 5]
+  preserve: false

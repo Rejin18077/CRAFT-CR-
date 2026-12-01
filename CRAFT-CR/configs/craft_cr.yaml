@@ -1,0 +1,13 @@
+seed: 42
+mode: pilot
+model: C3
+manifest: null
+channels: 48
+scales: [3, 5]
+blocks: [1, 2, 8, 2, 1]
+heads: [2, 2, 8, 2, 2]
+batch_size: 1
+epochs: 20
+learning_rate: 0.0006
+device: cuda
+output_dir: outputs/craft_cr

@@ -1,0 +1,24 @@
+# User must prepare manifests/sen12ms.csv from original GeoTIFFs and verified ROI splits.
+# This config is a proposed common recipe, not a reproduction of ATT-CR training.
+seed: 42
+mode: full
+model: C3
+manifest: manifests/sen12ms.csv
+channels: 48
+blocks: [1, 2, 8, 2, 1]
+heads: [2, 2, 8, 2, 2]
+scales: [3, 5]
+batch_size: 1
+accumulate_steps: 16
+amp: true
+workers: 2
+epochs: 30
+learning_rate: 0.0006
+weight_decay: 0.0001
+milestones: [15, 20, 25]
+lr_gamma: 0.5
+gradient_clip: 5.0
+augment: true
+device: cuda
+threads: 2
+output_dir: outputs/full_experiment/C3_seed42
