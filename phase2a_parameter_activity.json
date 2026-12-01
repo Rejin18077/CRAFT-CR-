@@ -1,0 +1,80 @@
+{
+  "configuration": "Full-width default C=48; seed 42, one 8x8 synthetic batch, output squared mean loss, preservation off, legacy projection, no mask. Gradient presence is path participation, not proof of meaningful contribution.",
+  "models": {
+    "A1": {
+      "registered": 6943884,
+      "registered_trainable": 6943884,
+      "gradient_present": 6943884,
+      "gradient_abs_nonzero": 6943884,
+      "no_gradient": 0,
+      "inactive_names": []
+    },
+    "B": {
+      "registered": 6599954,
+      "registered_trainable": 6599954,
+      "gradient_present": 6594241,
+      "gradient_abs_nonzero": 6594241,
+      "no_gradient": 5713,
+      "inactive_names": [
+        "cloud.0.weight",
+        "cloud.0.bias",
+        "cloud.2.weight",
+        "cloud.2.bias"
+      ]
+    },
+    "C1": {
+      "registered": 8400917,
+      "registered_trainable": 8400917,
+      "gradient_present": 7520593,
+      "gradient_abs_nonzero": 7520593,
+      "no_gradient": 880324,
+      "inactive_names": [
+        "cloud.0.weight",
+        "cloud.0.bias",
+        "cloud.2.weight",
+        "cloud.2.bias",
+        "fusions.0.rel.0.weight",
+        "fusions.0.rel.0.bias",
+        "fusions.0.rel.2.weight",
+        "fusions.0.rel.2.bias",
+        "fusions.1.rel.0.weight",
+        "fusions.1.rel.0.bias",
+        "fusions.1.rel.2.weight",
+        "fusions.1.rel.2.bias",
+        "fusions.2.rel.0.weight",
+        "fusions.2.rel.0.bias",
+        "fusions.2.rel.2.weight",
+        "fusions.2.rel.2.bias"
+      ]
+    },
+    "C2": {
+      "registered": 8400917,
+      "registered_trainable": 8400917,
+      "gradient_present": 7526306,
+      "gradient_abs_nonzero": 7526306,
+      "no_gradient": 874611,
+      "inactive_names": [
+        "fusions.0.rel.0.weight",
+        "fusions.0.rel.0.bias",
+        "fusions.0.rel.2.weight",
+        "fusions.0.rel.2.bias",
+        "fusions.1.rel.0.weight",
+        "fusions.1.rel.0.bias",
+        "fusions.1.rel.2.weight",
+        "fusions.1.rel.2.bias",
+        "fusions.2.rel.0.weight",
+        "fusions.2.rel.0.bias",
+        "fusions.2.rel.2.weight",
+        "fusions.2.rel.2.bias"
+      ]
+    },
+    "C3": {
+      "registered": 8400917,
+      "registered_trainable": 8400917,
+      "gradient_present": 8400917,
+      "gradient_abs_nonzero": 8400917,
+      "no_gradient": 0,
+      "inactive_names": []
+    }
+  }
+}

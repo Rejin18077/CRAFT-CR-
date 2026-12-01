@@ -1,0 +1,24 @@
+A1 B=1 size=32: out=(1, 13, 32, 32)
+A1 B=2 size=64: out=(2, 13, 64, 64)
+B B=1 size=32: out=(1, 13, 32, 32)
+B B=2 size=64: out=(2, 13, 64, 64)
+C1 B=1 size=32: out=(1, 13, 32, 32)
+C1 B=2 size=64: out=(2, 13, 64, 64)
+C2 B=1 size=32: out=(1, 13, 32, 32)
+C2 B=2 size=64: out=(2, 13, 64, 64)
+C3 B=1 size=32: out=(1, 13, 32, 32)
+  stage 1 F=(1, 8, 32, 32) R=(1, 1, 32, 32) G=(1, 8, 32, 32)
+  stage 2 F=(1, 16, 16, 16) R=(1, 1, 16, 16) G=(1, 16, 16, 16)
+  stage 3 F=(1, 32, 8, 8) R=(1, 1, 8, 8) G=(1, 32, 8, 8)
+C3 B=2 size=64: out=(2, 13, 64, 64)
+C3 cross-folder output max abs difference: 0.0
+mode concat cloud gradient? False reliability gradients? [None, None, None]
+mode gate cloud gradient? False reliability gradients? [False, False, False]
+mode cloud cloud gradient? True reliability gradients? [False, False, False]
+mode full cloud gradient? True reliability gradients? [True, True, True]
+A1 official checkpoint full model scan vs dense max abs: 2.384185791015625e-07
+A1 odd size: RuntimeError pixel_unshuffle expects height to be divisible by downscale_factor, but input.size(-2)=9 is not divisible by 2
+default full C3 output: (1, 13, 32, 32) finite: True
+fused: [(1, 48, 32, 32), (1, 96, 16, 16), (1, 192, 8, 8)]
+reliability: [(1, 1, 32, 32), (1, 1, 16, 16), (1, 1, 8, 8)]
+gate: [(1, 48, 32, 32), (1, 96, 16, 16), (1, 192, 8, 8)]

@@ -1,0 +1,15 @@
+flowchart LR
+  O["Cloudy Sentinel-2<br/>13 × 256 × 256"] --> OS["Optical stem"]
+  O --> M["Learned score M<br/>(not calibrated)"]
+  S["Sentinel-1 SAR<br/>2 × 256 × 256"] --> SS["SAR stem"]
+  OS --> O1["Optical 1<br/>48 × 256²"] --> O2["Optical 2<br/>96 × 128²"] --> O3["Optical 3<br/>192 × 64²"]
+  SS --> S1["SAR 1<br/>48 × 256²"] --> S2["SAR 2<br/>96 × 128²"] --> S3["SAR 3<br/>192 × 64²"]
+  O1 --> F1["Fusion F1"]; S1 --> F1; M -.-> F1
+  O2 --> F2["Fusion F2"]; S2 --> F2; M -.-> F2
+  O3 --> F3["Fusion F3"]; S3 --> F3; M -.-> F3
+  F3 --> D2["Decoder D2"]; F2 --> D2
+  D2 --> D1["Decoder D1"]; F1 --> D1
+  D1 --> REC["3×3 reconstruction Δ"]
+  REC --> ADD["Add cloudy input"]
+  O --> ADD
+  ADD --> Y["13-band output"]
