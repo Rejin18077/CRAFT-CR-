@@ -1,0 +1,13 @@
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.pt
+*.npz
+*.npy
+CRAFT-CR/external/
+CRAFT-CR/outputs/
+CRAFT-CR/logs/
+CRAFT-CR-Proposed/outputs/
+CRAFT-CR-Proposed/checkpoints/
