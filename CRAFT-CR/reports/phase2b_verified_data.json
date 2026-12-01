@@ -1,0 +1,104 @@
+{
+  "manifest_status": "candidate_hash_frozen_geographic_and_source_unverified",
+  "counts": {
+    "train": {
+      "samples": 512,
+      "scenes": 16,
+      "by_season": {
+        "fall": 128,
+        "spring": 128,
+        "summer": 128,
+        "winter": 128
+      },
+      "input_invalid_pixels_finite_only": 0,
+      "loss_invalid_pixels_finite_only": 0,
+      "raw_ranges": {
+        "sar": [
+          -40.74667739868164,
+          2.041785955429077
+        ],
+        "cloudy": [
+          2.0,
+          13998.0
+        ],
+        "target": [
+          1.0,
+          10501.0
+        ]
+      }
+    },
+    "val": {
+      "samples": 128,
+      "scenes": 8,
+      "by_season": {
+        "fall": 32,
+        "spring": 32,
+        "summer": 32,
+        "winter": 32
+      },
+      "input_invalid_pixels_finite_only": 0,
+      "loss_invalid_pixels_finite_only": 0,
+      "raw_ranges": {
+        "sar": [
+          -38.47100067138672,
+          0.0
+        ],
+        "cloudy": [
+          1.0,
+          15275.0
+        ],
+        "target": [
+          1.0,
+          11567.0
+        ]
+      }
+    },
+    "test": {
+      "samples": 128,
+      "scenes": 4,
+      "by_season": {
+        "spring": 32,
+        "summer": 32,
+        "fall": 32,
+        "winter": 32
+      },
+      "input_invalid_pixels_finite_only": 0,
+      "loss_invalid_pixels_finite_only": 0,
+      "raw_ranges": {
+        "sar": [
+          -34.602317810058594,
+          1.8336691856384277
+        ],
+        "cloudy": [
+          0.0,
+          12408.0
+        ],
+        "target": [
+          5.0,
+          6817.0
+        ]
+      }
+    }
+  },
+  "source_receipt_scenes": 12,
+  "source_receipt_samples": 576,
+  "reused_existing_samples": 192,
+  "duplicate_sample_ids": 0,
+  "duplicate_file_hashes": 0,
+  "duplicate_content_hashes": 0,
+  "cross_split_scene_overlap": 0,
+  "known_prior_test_scene_overlap": 0,
+  "frozen_hashes": {
+    "status": "candidate_hash_frozen_geographic_and_source_unverified",
+    "manifest_sha256": {
+      "train": "8bb0c2af8e1dc6f810ae1a614d976ba9428e13019572cebfd47b685569155c7a",
+      "val": "c4f1728acb4c28e172ea801a50a557d48ed626424bc3aaa4e175ce4be4032c27",
+      "test": "e182014e76a0baa1e90309ccadc97b4e65a641ec7b15df9b67cd5c1f71c87fa5"
+    },
+    "plan_sha256": "415909c786114f3eb442ed45f5887c4fc34d6868ec44c6af5f3c1a6a52802dc7",
+    "prior_inventory_sha256": "61b279fad707bda6336f80b40f9ab0be3931e82d9fb44a18631c804c3683a79a",
+    "mirror_tree_sha256": "3b6c7b2d1d4c1e6be4275f62e623d83236dcf5f476340cb8f95e19dff739e26f",
+    "description": "Hash freeze detects changes; it does not make files immutable or certify official test status."
+  },
+  "warning": "Integrity and scene IDs verified, not geographic independence, original TIFF correspondence, registration, physical band/SAR interpretation, nodata semantics, cloud masks or official benchmark equivalence. Candidate test pixels inspected only for integrity, never model outputs. Training configs remain disabled."
+}
