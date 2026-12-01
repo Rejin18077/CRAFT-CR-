@@ -1,0 +1,13 @@
+{
+  "design": "Same weights and same inputs; optional output preservation applied after the same C3 forward pass. No training.",
+  "selection_warning": "All existing cohorts are exploratory: checkpoint_selection selected checkpoints and new_scene_holdout was already inspected to choose the hypothesis. Do not treat these as a fresh test set.",
+  "m_warning": "M is uncalibrated; neither lower correction nor lower error establishes reliable cloud detection.",
+  "mask_warning": "Cloud/clear metrics are blank without explicitly user-reviewed masks; reviewer verification is not independently audited by this script.",
+  "data_warning": "Original CRS, nodata, registration, SAR ordering and cross-scene geographic independence are not independently verified.",
+  "checkpoint_paths": {
+    "seed42": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/checkpoints/c3_pilot_best.pt",
+    "seed123": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/outputs/c3_followup/seed_123/best.pt",
+    "seed2024": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/outputs/c3_followup/seed_2024/best.pt"
+  },
+  "mask_manifest": null
+}
