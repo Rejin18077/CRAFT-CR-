@@ -1,0 +1,7 @@
+id,roi,season,split,cohort,path,sha256
+winter_42_p165,winter:42,winter,holdout,new_scene_holdout,/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/expanded_validation/samples/winter_42_p165.npz,d118cabaf053e343b278c68542d8f943d06bed497627a3985e9ceb1f1f961eef
+winter_42_p89,winter:42,winter,holdout,new_scene_holdout,/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/expanded_validation/samples/winter_42_p89.npz,24457e63e2a39d27957301297c3dc021d9773958f005cfbe97ba9b7b6e247087
+winter_42_p94,winter:42,winter,holdout,new_scene_holdout,/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/expanded_validation/samples/winter_42_p94.npz,53bbbdad5b603f533ac5190b9be0bb7cb92bba5a4f4c26d1eb54f8dd8e17fb41
+fall_6_p170,fall:6,fall,holdout,new_scene_holdout,/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/expanded_validation/samples/fall_6_p170.npz,2f05142c1de11c90b203a07aae9f8982fc3d461ebde731c9203ce1f08cfa71f8
+winter_42_p84,winter:42,winter,holdout,new_scene_holdout,/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/expanded_validation/samples/winter_42_p84.npz,ba6b637f8814864c91b25ec5ebef55328f2b99aa56be954529cdda20d243d5e3
+fall_6_p100,fall:6,fall,holdout,new_scene_holdout,/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/data/expanded_validation/samples/fall_6_p100.npz,522483d18fbd20c48cbe3bf9612da1854469c11174bb710964d518a4dc038fb2

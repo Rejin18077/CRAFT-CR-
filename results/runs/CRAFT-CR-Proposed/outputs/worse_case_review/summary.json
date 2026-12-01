@@ -1,0 +1,35 @@
+{
+  "checkpoint": "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/checkpoints/c3_pilot_best.pt",
+  "groups": {
+    "new_scene_holdout": {
+      "n": 6,
+      "scenes": 2,
+      "improved_vs_input_count": 0,
+      "mae": 0.03575068432837725,
+      "input_mae": 0.029691670866062243,
+      "output_change_mae": 0.028361483787496884,
+      "rmse": 0.04782396333624741,
+      "psnr": 27.52866130440702,
+      "sam_degrees": 14.051119009653727,
+      "score_mean": 0.5432358781496683,
+      "detector_score_mean": 0.17235483850042024,
+      "score_pearson_vs_unverified_detector": 0.10484117566959834,
+      "band_mae": {
+        "B01": 0.0475615660349528,
+        "B02": 0.03627506922930479,
+        "B03": 0.02899750911941131,
+        "B04": 0.030295852726946276,
+        "B05": 0.02100054236749808,
+        "B06": 0.038048130149642624,
+        "B07": 0.04861880916481217,
+        "B08": 0.05007826164364815,
+        "B8A": 0.07208628331621487,
+        "B09": 0.02608866896480322,
+        "B10": 0.011131157477696737,
+        "B11": 0.03258965055768689,
+        "B12": 0.021987397999813158
+      }
+    }
+  },
+  "warning": "Only finite data verified. CRS, geographic overlap, registration, band ordering and nodata are not independently verified. Detector scores and score correlations are uncalibrated, unverified proxies; no cloud-only metric or benchmark claim."
+}
