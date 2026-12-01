@@ -54,3 +54,18 @@ def load_upstream_class(root):
     plot=types.ModuleType(prefix+'.models.plot_feature'); plot.__all__=[]; sys.modules[plot.__name__]=plot
     return _module(prefix+'.models.archs.ATT_CR_Model',arch).ATT_CR
 
+class OfficialATTCR(nn.Module):
+    def __init__(self,root,weights=None,optical_only=False,dim=48,num_blocks=(1,2,8,2,1),heads=(2,2,8,2,2),scales=((3,5),(3,5),(1,3),(3,5),(3,5))):
+        super().__init__(); cls=load_upstream_class(root); self.optical_only=optical_only
+        self.model=cls(inp_channels=13 if optical_only else 15,out_channels=13,dim=dim,num_blocks=list(num_blocks),heads=list(heads),scales=[list(s) for s in scales],ffn_expansion_factor=2.66,bias=False,LayerNorm_type='WithBias')
+        if weights:
+            checkpoint=torch.load(weights,map_location='cpu',weights_only=False); state=checkpoint.get('params',checkpoint); self.model.load_state_dict(state,strict=True)
+    def forward(self,optical,sar):
+        if optical.ndim!=4 or sar.ndim!=4 or optical.shape[1]!=13 or sar.shape[1]!=2 or optical.shape[0]!=sar.shape[0] or optical.shape[-2:]!=sar.shape[-2:]:
+            raise ValueError('Expected aligned optical [B,13,H,W] and SAR [B,2,H,W]')
+        if min(optical.shape[-2:])<4 or any(n%4 for n in optical.shape[-2:]):
+            raise ValueError('ATT-CR requires height and width divisible by 4 and at least 4 pixels; pad or crop explicitly before inference')
+        # Package convention is 0..1; upstream uses 0..5 and SAR-first.
+        x=optical*5 if self.optical_only else torch.cat([sar,optical*5],1)
+        pred=self.model(x)/5
+        return pred, {}
