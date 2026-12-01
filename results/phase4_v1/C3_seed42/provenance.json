@@ -1,0 +1,37 @@
+{
+  "python": "3.9.21",
+  "torch": "2.8.0+cu128",
+  "cuda_build": "12.8",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "manifest_sha256": "9cea45ffbe1d5fb67daa47c9297954c7750a997df7822747944cfbea828d4b9b",
+  "split_manifest_sha256": {
+    "train": "8bb0c2af8e1dc6f810ae1a614d976ba9428e13019572cebfd47b685569155c7a",
+    "val": "c4f1728acb4c28e172ea801a50a557d48ed626424bc3aaa4e175ce4be4032c27",
+    "test": "e182014e76a0baa1e90309ccadc97b4e65a641ec7b15df9b67cd5c1f71c87fa5",
+    "prior_use_inventory": "61b279fad707bda6336f80b40f9ab0be3931e82d9fb44a18631c804c3683a79a",
+    "manifest_freeze": "bbb4b89ca393746739a8fde2ae85af66dac19e6dda66e30df1704cf80d40b9b5"
+  },
+  "config_sha256": "a126ec7d9505b70419aef2b2f5cf867e96c77e6150085bb19a0a9dac28352e96",
+  "commits": {
+    "project": null,
+    "attcr": "677bac805e20d6f067826b4df030dfbda477dc06"
+  },
+  "file_sha256": {
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/train.py": "95e4f729ff93d33174bce39dba4ffe9d1d861285277d01d9475f6d902bed70d9",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/src/craft_cr/models.py": "01be5ac25881fd46caa666574f5b37af96cef3c32326cc146c1451c75953801c",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/src/craft_cr/metrics.py": "437a19243d3426e8561ba3ac5d9c24453e42199b8696e83cc2b7c43f82d585ce",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/src/craft_cr/experiment.py": "da72c3f6216f54dc5a35d5f440519c65d6fad61495d021ad6201a15e3cb0cca0",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/src/craft_cr/data.py": "5d1a7f0e4dcf1daab7cb35f51375040b1761fb297bd01bc61f1ff042fd407709",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/src/craft_cr/phase2b_data.py": "b76bd7b549b01977f130d9e4167681e2714bf513fceefa406d1769ed89b0e598",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/src/craft_cr/train.py": "c88f548d283128f79c9c3956504bc42f0cd5e423f31b1819f077dd5ede83d284",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/src/craft_cr/official_attcr.py": "2846902c195958691e1503a69b1a7aab47aebf859bd995f3552b1c9162d20a7d",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/src/craft_cr/attention.py": "d5b0b1a34e3cba7bdab0f2ab2922b09cbcb7cf5b8ec7092cdcfd901151f97a17",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/src/craft_cr/blocks.py": "ea1ece2ad8899c061cedd1cc160059cf4295c155d199363aa3219a0327c1e75b",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/src/craft_cr/validity.py": "bc0f43bd3efa97a66bd59d1423eb6e7465159488d663d5e68aabcb445a04daaa",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/src/craft_cr/losses.py": "5528a4bb0adad8d739821e6397d117f075dbcb06c89a5acd9e1e2a678ad12050",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR-Proposed/src/craft_cr/preprocessing.py": "b5d0bde4a2ed7d24a3521ee706c779412aa7e63706a292dddf79d59cc6b18b76",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/external/ATT-CR/basicsr/models/archs/ATT_CR_Model.py": "3847364bd096458fe48158e5e652840ac40eb285910bbe5bb297583c1fcb1626",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/external/ATT-CR/basicsr/models/archs/causal_linear_attention.py": "a55f8eac0631adb8484b3aa612327cf200324e9f5f7b787ead2915ac2c6cab4d",
+    "/scratch/rithwik.agarwal.ug24/CRAFT-CR/external/ATT-CR/basicsr/models/feature_maps/base.py": "6839487db6cc9c485d83a0c4b79d7dec1d9f570c872cd136b6b868e39d0902ba"
+  }
+}
