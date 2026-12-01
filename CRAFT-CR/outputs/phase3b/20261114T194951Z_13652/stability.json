@@ -1,0 +1,292 @@
+[
+  {
+    "model": "A1",
+    "precision": "fp32",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.038147278130054474,
+        "seconds": 8.835173237021081
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.04644753783941269,
+        "seconds": 5.119799647945911
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14506666362285614,
+        "seconds": 5.086203873041086
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11301521211862564,
+        "seconds": 5.08886410202831
+      }
+    ],
+    "allocated": 11435877376,
+    "reserved": 12845056000
+  },
+  {
+    "model": "A1",
+    "precision": "bf16",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.03818867728114128,
+        "seconds": 5.788312106044032
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.04642438888549805,
+        "seconds": 5.135163706028834
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14513295888900757,
+        "seconds": 5.1379312260542065
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11304565519094467,
+        "seconds": 5.09449157002382
+      }
+    ],
+    "allocated": 6421094400,
+    "reserved": 7820279808
+  },
+  {
+    "model": "C3",
+    "precision": "fp32",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.0762469545006752,
+        "seconds": 12.731351051013917
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.06071821600198746,
+        "seconds": 6.174918942968361
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.1448257565498352,
+        "seconds": 5.9491426550084725
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11007463932037354,
+        "seconds": 6.159154606983066
+      }
+    ],
+    "allocated": 9238289408,
+    "reserved": 9466544128
+  },
+  {
+    "model": "C3",
+    "precision": "bf16",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.07637260854244232,
+        "seconds": 14.609898966969922
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.06087881699204445,
+        "seconds": 6.876684023998678
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14482809603214264,
+        "seconds": 6.606448819977231
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11004635691642761,
+        "seconds": 6.514212875044905
+      }
+    ],
+    "allocated": 5924917248,
+    "reserved": 6058672128
+  },
+  {
+    "model": "B",
+    "precision": "fp32",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.07519043982028961,
+        "seconds": 6.085479190922342
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.06470191478729248,
+        "seconds": 6.324111765017733
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14313183724880219,
+        "seconds": 6.117385245044716
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11366139352321625,
+        "seconds": 6.158790904912166
+      }
+    ],
+    "allocated": 8984667136,
+    "reserved": 9189720064
+  },
+  {
+    "model": "B",
+    "precision": "bf16",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.0752057433128357,
+        "seconds": 6.8356738039292395
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.06461126357316971,
+        "seconds": 6.544865538016893
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14304979145526886,
+        "seconds": 6.85146323707886
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11354033648967743,
+        "seconds": 6.94222233898472
+      }
+    ],
+    "allocated": 5773049856,
+    "reserved": 6503268352
+  },
+  {
+    "model": "C1",
+    "precision": "fp32",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.07621559500694275,
+        "seconds": 6.467717177933082
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.060741301625967026,
+        "seconds": 6.474499730975367
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14489763975143433,
+        "seconds": 6.130021010991186
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11008315533399582,
+        "seconds": 6.347963659092784
+      }
+    ],
+    "allocated": 9163875840,
+    "reserved": 9407823872
+  },
+  {
+    "model": "C1",
+    "precision": "bf16",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.07631313055753708,
+        "seconds": 7.127180431969464
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.060884758830070496,
+        "seconds": 6.960838688071817
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14491966366767883,
+        "seconds": 6.452617744915187
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11006824672222137,
+        "seconds": 6.572259398060851
+      }
+    ],
+    "allocated": 5867261952,
+    "reserved": 6039797760
+  },
+  {
+    "model": "C2",
+    "precision": "fp32",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.07617746293544769,
+        "seconds": 6.382143214927055
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.06071064621210098,
+        "seconds": 6.3422021409496665
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14490549266338348,
+        "seconds": 6.195280808955431
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11010491102933884,
+        "seconds": 6.453552931896411
+      }
+    ],
+    "allocated": 9133411840,
+    "reserved": 9430892544
+  },
+  {
+    "model": "C2",
+    "precision": "bf16",
+    "status": "passed",
+    "updates": [
+      {
+        "sample_id": "fall_1_p100",
+        "loss": 0.07629886269569397,
+        "seconds": 7.321382911992259
+      },
+      {
+        "sample_id": "fall_1_p121",
+        "loss": 0.06083574518561363,
+        "seconds": 6.989623614936136
+      },
+      {
+        "sample_id": "fall_1_p144",
+        "loss": 0.14491993188858032,
+        "seconds": 6.874809617060237
+      },
+      {
+        "sample_id": "fall_1_p167",
+        "loss": 0.11008255183696747,
+        "seconds": 7.162727179005742
+      }
+    ],
+    "allocated": 5869580800,
+    "reserved": 6018826240
+  }
+]

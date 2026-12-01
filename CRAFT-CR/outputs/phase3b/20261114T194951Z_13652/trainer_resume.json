@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "precision": "fp32",
+  "epochs": 2,
+  "batches_per_epoch": 4,
+  "gradient_accumulation": 2,
+  "global_step": 4,
+  "tolerance": 1e-06,
+  "sample_order_hashes": [
+    "d094dbb4e1f50896251557fd02fbedb2349825c375d93485a50fbacab1f82ce4",
+    "d467621395a7f402f620cd67fcd35f122a938345013a6b4d54fe60e3904f28e0"
+  ],
+  "limitation": "epoch-boundary restart, not mid-epoch; CPU vs GPU bitwise equality is not claimed"
+}
