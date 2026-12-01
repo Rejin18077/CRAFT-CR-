@@ -1,0 +1,12 @@
+{
+  "source": "cloudy optical input only",
+  "crop": "[96:160,96:160]",
+  "shape": [
+    64,
+    64
+  ],
+  "rgb": "B04 B03 B02",
+  "swir_nir_red": "B11 B08 B04",
+  "stretch": "reflectance * 2.5, clipped for display",
+  "warning": "Band order, registration, CRS and nodata not independently verified; visual review is not automatically ground truth."
+}

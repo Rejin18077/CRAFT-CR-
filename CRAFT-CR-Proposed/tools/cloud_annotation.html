@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>C3 cloud-mask review</title>
+<style>
+body{font:16px system-ui,sans-serif;max-width:1000px;margin:2rem auto;padding:0 1rem;color:#14263b;line-height:1.45}
+.notice{background:#fff3d6;padding:1rem;border-left:4px solid #b96e00}.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:1rem 0}
+button,input{font:inherit;padding:.35rem}.canvas-wrap{display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap}canvas{width:512px;height:512px;max-width:100%;image-rendering:pixelated;touch-action:none;border:1px solid #64748b}
+</style></head><body>
+<h1>Cloud-mask review</h1>
+<p class="notice"><strong>Manual review aid, not ground truth.</strong> Load only the model-blind cloudy optical views created by <code>prepare_annotation_inputs.py</code>. The mask begins entirely unknown. Label cloud or clear pixels only when you have enough independent evidence. Do not use the C3 score, its reconstruction, or a cloudy-minus-clear difference to create labels. Original georeferencing and nodata remain unverified.</p>
+<label>Open a 64×64 optical PNG: <input id="image" type="file" accept="image/png"></label>
+<p id="sample">No image loaded.</p>
+<div class="toolbar">
+<label>Paint: <select id="label"><option value="255">Cloud</option><option value="0">Clear</option><option value="127">Unknown</option></select></label>
+<label>Brush radius (pixels): <input id="radius" type="number" min="1" max="16" value="2"></label>
+<button id="reset">Reset to unknown</button><button id="download">Download mask PNG</button>
+</div>
+<div class="canvas-wrap"><canvas id="canvas" width="64" height="64" aria-label="Annotation canvas"></canvas><div><p>Overlay: <strong style="color:#dc2626">red = cloud</strong>, <strong style="color:#2563eb">blue = clear</strong>, no overlay = unknown.</p><p>The exported PNG uses exact grayscale values <code>255=cloud, 0=clear, 127=unknown</code>. It contains labels, not the background image. Changing the displayed composite after painting resets the annotation.</p><p>The browser download must be copied back to the HPC folder. Then use the conversion command in <code>docs/preservation_experiment.md</code>. Enter reviewer and provenance information yourself; a reviewed flag is not automatic verification.</p></div></div>
+<script>
+const canvas=document.getElementById('canvas'),ctx=canvas.getContext('2d'),labels=new Uint8Array(4096);labels.fill(127);let source=null,painting=false,last=null,basename='mask';
+function render(){ctx.clearRect(0,0,64,64);if(source)ctx.drawImage(source,0,0);const overlay=ctx.createImageData(64,64);for(let i=0;i<labels.length;i++){let k=4*i;if(labels[i]===255){overlay.data[k]=235;overlay.data[k+1]=35;overlay.data[k+2]=35;overlay.data[k+3]=115}else if(labels[i]===0){overlay.data[k]=30;overlay.data[k+1]=100;overlay.data[k+2]=240;overlay.data[k+3]=105}}const layer=document.createElement('canvas');layer.width=64;layer.height=64;layer.getContext('2d').putImageData(overlay,0,0);ctx.drawImage(layer,0,0)}
+function point(e){const r=canvas.getBoundingClientRect();return [Math.max(0,Math.min(63,Math.floor((e.clientX-r.left)*64/r.width))),Math.max(0,Math.min(63,Math.floor((e.clientY-r.top)*64/r.height)))]}
+function dot(x,y){const radius=Math.max(1,Math.min(16,Number(document.getElementById('radius').value)||1)),value=Number(document.getElementById('label').value);for(let j=Math.max(0,y-radius);j<=Math.min(63,y+radius);j++)for(let i=Math.max(0,x-radius);i<=Math.min(63,x+radius);i++)if((i-x)**2+(j-y)**2<=radius**2)labels[j*64+i]=value}
+function paint(e){if(!painting||!source)return;let p=point(e);if(last){const n=Math.max(Math.abs(p[0]-last[0]),Math.abs(p[1]-last[1]),1);for(let i=0;i<=n;i++)dot(Math.round(last[0]+(p[0]-last[0])*i/n),Math.round(last[1]+(p[1]-last[1])*i/n))}else dot(...p);last=p;render()}
+canvas.addEventListener('pointerdown',e=>{painting=true;last=null;canvas.setPointerCapture(e.pointerId);paint(e)});canvas.addEventListener('pointermove',paint);canvas.addEventListener('pointerup',()=>{painting=false;last=null});canvas.addEventListener('pointercancel',()=>{painting=false;last=null});
+document.getElementById('image').addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;let img=new Image();img.onload=()=>{if(img.width!==64||img.height!==64){alert('Input must be 64×64.');return}source=img;basename=file.name.replace(/_(rgb|swir_nir_red)\.png$/i,'').replace(/\.png$/i,'');labels.fill(127);document.getElementById('sample').textContent='Sample: '+basename;render()};img.src=URL.createObjectURL(file)});
+document.getElementById('reset').onclick=()=>{if(confirm('Reset every label to unknown?')){labels.fill(127);render()}};
+document.getElementById('download').onclick=()=>{if(!source){alert('Load an optical image first.');return}const out=document.createElement('canvas');out.width=64;out.height=64;let c=out.getContext('2d'),im=c.createImageData(64,64);for(let i=0;i<labels.length;i++){let k=4*i;im.data[k]=im.data[k+1]=im.data[k+2]=labels[i];im.data[k+3]=255}c.putImageData(im,0,0);const a=document.createElement('a');a.download=basename+'_manual_mask.png';a.href=out.toDataURL('image/png');a.click()};render();
+</script></body></html>
