@@ -1,0 +1,14 @@
+{
+  "model": "C3",
+  "parameters": 101591,
+  "device": "cpu",
+  "gpu": null,
+  "input_size": 8,
+  "batch_size": 1,
+  "dtype": "torch.float32",
+  "latency_ms": 5.067545993370004,
+  "peak_cuda_bytes": null,
+  "macs": null,
+  "flops": null,
+  "note": "MACs/FLOPs not measured; custom attention must be counted separately."
+}

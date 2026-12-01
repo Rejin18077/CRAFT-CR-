@@ -1,0 +1,10 @@
+A1: 128 images, largest MAE difference from saved test 3.73e-08
+B: 128 images, largest MAE difference from saved test 3.97e-06
+C1: 128 images, largest MAE difference from saved test 1.94e-07
+C2: 128 images, largest MAE difference from saved test 1.27e-07
+C3: 128 images, largest MAE difference from saved test 9.69e-08
+sheet written for fall:26: 32 images
+sheet written for spring:40: 32 images
+sheet written for summer:40: 32 images
+sheet written for winter:61: 32 images
+RENDER_COMPLETE

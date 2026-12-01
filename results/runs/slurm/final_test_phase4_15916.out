@@ -1,0 +1,23 @@
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/A1_seed42
+A1 preflight: measured=0.052201 recorded=0.052201
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/B_seed42
+B preflight: measured=0.037595 recorded=0.037595
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/C1_seed42
+C1 preflight: measured=0.041853 recorded=0.041853
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/C2_seed42
+C2 preflight: measured=0.037170 recorded=0.037170
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/C3_seed42
+C3 preflight: measured=0.047200 recorded=0.047200
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/A1_seed42
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/B_seed42
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/C1_seed42
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/C2_seed42
+128 phase2b_mirror samples evaluated; saved to outputs/phase4_v1/C3_seed42
+
+HELD-OUT TEST, 128 images, mean per image (lower MAE is better)
+ C2 MAE=0.0389 RMSE=0.0517 PSNR=26.16 SAM=8.80 SSIM=0.7872 input_MAE=0.1101
+ C3 MAE=0.0389 RMSE=0.0512 PSNR=26.29 SAM=8.99 SSIM=0.7745 input_MAE=0.1101
+ A1 MAE=0.0433 RMSE=0.0571 PSNR=25.36 SAM=9.74 SSIM=0.7859 input_MAE=0.1101
+ C1 MAE=0.0434 RMSE=0.0575 PSNR=25.34 SAM=10.71 SSIM=0.7707 input_MAE=0.1101
+  B MAE=0.0498 RMSE=0.0641 PSNR=25.09 SAM=10.17 SSIM=0.7663 input_MAE=0.1101
+FINAL_TEST_COMPLETE

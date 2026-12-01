@@ -1,0 +1,71 @@
+{
+  "split": "test",
+  "mode": "synthetic",
+  "mask_metrics": "Only calculated when an independent evaluation mask is supplied; otherwise NaN",
+  "samples": [
+    {
+      "mae": 0.22783634066581726,
+      "rmse": 0.3239656686782837,
+      "psnr": 9.790020942687988,
+      "sam_degrees": 18.57563018798828,
+      "ssim": 0.6661688089370728,
+      "ndvi_mae": 0.27247968316078186,
+      "ndvi_rmse": 0.34638914465904236,
+      "cloud_mae": 0.4413760304450989,
+      "cloud_psnr": 5.642336903366005,
+      "clear_mae": 0.11981035768985748,
+      "sample_id": "synthetic-0",
+      "roi": "synthetic-0",
+      "attcr_psnr": 9.790020354466607,
+      "attcr_ssim": 0.6759181618690491
+    },
+    {
+      "mae": 0.23054364323616028,
+      "rmse": 0.33017057180404663,
+      "psnr": 9.625232696533203,
+      "sam_degrees": 18.61148452758789,
+      "ssim": 0.5713921189308167,
+      "ndvi_mae": 0.24845916032791138,
+      "ndvi_rmse": 0.31889069080352783,
+      "cloud_mae": 0.4486319124698639,
+      "cloud_psnr": 5.4882488764995205,
+      "clear_mae": 0.11827336996793747,
+      "sample_id": "synthetic-1",
+      "roi": "synthetic-1",
+      "attcr_psnr": 9.625232574516062,
+      "attcr_ssim": 0.6593961715698242
+    },
+    {
+      "mae": 0.22043848037719727,
+      "rmse": 0.31672781705856323,
+      "psnr": 9.986275672912598,
+      "sam_degrees": 18.775442123413086,
+      "ssim": 0.6360507011413574,
+      "ndvi_mae": 0.26734092831611633,
+      "ndvi_rmse": 0.3568769097328186,
+      "cloud_mae": 0.4371284246444702,
+      "cloud_psnr": 5.635845375266553,
+      "clear_mae": 0.12014195322990417,
+      "sample_id": "synthetic-2",
+      "roi": "synthetic-2",
+      "attcr_psnr": 9.986275547633362,
+      "attcr_ssim": 0.6876550316810608
+    },
+    {
+      "mae": 0.22566485404968262,
+      "rmse": 0.32399556040763855,
+      "psnr": 9.789217948913574,
+      "sam_degrees": 18.71434211730957,
+      "ssim": 0.5918709635734558,
+      "ndvi_mae": 0.2741695046424866,
+      "ndvi_rmse": 0.36262720823287964,
+      "cloud_mae": 0.44351449608802795,
+      "cloud_psnr": 5.545240174414285,
+      "clear_mae": 0.11927317827939987,
+      "sample_id": "synthetic-3",
+      "roi": "synthetic-3",
+      "attcr_psnr": 9.78921853476266,
+      "attcr_ssim": 0.678659200668335
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/train.py", line 118, in <module>
+    if __name__=='__main__':main()
+  File "/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/train.py", line 117, in main
+    run(cfg,args.resume)
+  File "/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/train.py", line 23, in run
+    if not resume and ((out/'last.pt').exists() or (out/'history.csv').exists()):raise FileExistsError(f'Existing run in {out}; choose a new output or explicitly resume')
+FileExistsError: Existing run in outputs/phase4_v1/C2_seed42; choose a new output or explicitly resume

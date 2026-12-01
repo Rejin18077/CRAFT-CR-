@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "mode": "synthetic",
+  "model": "A1",
+  "size": 16,
+  "channels": 8,
+  "samples": 4,
+  "batch_size": 2,
+  "epochs": 1,
+  "steps_per_epoch": 2,
+  "learning_rate": 0.0001,
+  "device": "cpu",
+  "output_dir": "outputs/ablations/A1_seed42",
+  "official_weights": null,
+  "tiny_baseline": true
+}

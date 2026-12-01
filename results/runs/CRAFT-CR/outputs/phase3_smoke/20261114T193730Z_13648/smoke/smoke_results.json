@@ -1,0 +1,840 @@
+{
+  "environment": {
+    "torch": "2.8.0+cu128",
+    "torch_cuda_build": "12.8",
+    "cuda_available": true,
+    "device": "cuda",
+    "cuda_visible_devices": "0",
+    "slurm_job_id": "13648",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "bf16_supported": true,
+    "fp16_supported": "requires numerical smoke test",
+    "compute_capability": [
+      12,
+      0
+    ],
+    "vram_total_bytes": 25367150592,
+    "vram_free_bytes": 25130827776
+  },
+  "sample_id": "fall_1_p100",
+  "manifest_hashes": {
+    "train": "8bb0c2af8e1dc6f810ae1a614d976ba9428e13019572cebfd47b685569155c7a",
+    "val": "c4f1728acb4c28e172ea801a50a557d48ed626424bc3aaa4e175ce4be4032c27",
+    "test": "e182014e76a0baa1e90309ccadc97b4e65a641ec7b15df9b67cd5c1f71c87fa5"
+  },
+  "training_policy": {
+    "seed": 42,
+    "input_mask_policy": "none",
+    "preservation": false,
+    "single_scale_projection": "legacy_v1",
+    "microbatch": 1,
+    "pretrained_weights": false,
+    "smoke_lr": 0.0001,
+    "preprocessing": "shared Phase 2B loader; SAR units and geographic metadata unverified"
+  },
+  "results": [
+    {
+      "status": "passed",
+      "model": "A1",
+      "precision": "fp32",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 6943884,
+      "registered_trainable_parameters": 6943884,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.038147278130054474,
+          "forward_seconds": 2.075565447099507,
+          "backward_seconds": 5.092036377056502,
+          "optimizer_seconds": 0.21935940196271986,
+          "update_total_seconds": 7.441652743029408,
+          "tracked_parameter": "model.patch_embed.proj.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 6943884,
+          "parameters_without_gradient": 0,
+          "no_gradient_names": []
+        },
+        {
+          "step": 2,
+          "loss": 0.03303481638431549,
+          "forward_seconds": 0.35276815004181117,
+          "backward_seconds": 4.679545773076825,
+          "optimizer_seconds": 0.009125007083639503,
+          "update_total_seconds": 5.129748184001073,
+          "tracked_parameter": "model.patch_embed.proj.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 6943884,
+          "parameters_without_gradient": 0,
+          "no_gradient_names": []
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 0.27487992600072175,
+      "peak_allocated_bytes": 11405238784,
+      "peak_reserved_bytes": 12819890176,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation."
+    },
+    {
+      "status": "passed",
+      "model": "A1",
+      "precision": "bf16",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 6943884,
+      "registered_trainable_parameters": 6943884,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.03818867728114128,
+          "forward_seconds": 2.4948371200589463,
+          "backward_seconds": 5.780052240006626,
+          "optimizer_seconds": 0.01816132210660726,
+          "update_total_seconds": 8.319067768054083,
+          "tracked_parameter": "model.patch_embed.proj.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 6943884,
+          "parameters_without_gradient": 0,
+          "no_gradient_names": []
+        },
+        {
+          "step": 2,
+          "loss": 0.03301286697387695,
+          "forward_seconds": 0.3967485020402819,
+          "backward_seconds": 4.6564085150603205,
+          "optimizer_seconds": 0.009588529006578028,
+          "update_total_seconds": 5.151731840102002,
+          "tracked_parameter": "model.patch_embed.proj.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 6943884,
+          "parameters_without_gradient": 0,
+          "no_gradient_names": []
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 0.3199057390447706,
+      "peak_allocated_bytes": 6391029248,
+      "peak_reserved_bytes": 7855931392,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation.",
+      "fp32_comparison": {
+        "output_relative_mean_abs_difference": 0.001420213303820598,
+        "tracked_gradient_relative_mean_abs_difference": 0.003522641595404697,
+        "loss_relative_difference": 0.0010852449313216261,
+        "tracked_gradient_parameter": "model.patch_embed.proj.weight",
+        "interpretation": "Descriptive small-batch comparison; no validated universal acceptable threshold. Expert review required."
+      }
+    },
+    {
+      "model": "A1",
+      "precision": "fp16",
+      "status": "failed",
+      "reason": "FloatingPointError: Nonfinite loss or output / invalid output shape",
+      "traceback": "Traceback (most recent call last):\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 123, in main\n    result,current=run_case(name,precision,batch,device,a.updates,a.tiny,reference)\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 54, in run_case\n    if pred.shape!=batch['s2_clear'].shape or not torch.isfinite(pred).all() or not torch.isfinite(loss):raise FloatingPointError('Nonfinite loss or output / invalid output shape')\nFloatingPointError: Nonfinite loss or output / invalid output shape\n"
+    },
+    {
+      "status": "passed",
+      "model": "B",
+      "precision": "fp32",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 6599954,
+      "registered_trainable_parameters": 6599954,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.07519043982028961,
+          "forward_seconds": 3.1653778749750927,
+          "backward_seconds": 6.383352941018529,
+          "optimizer_seconds": 0.01968111004680395,
+          "update_total_seconds": 9.620395510923117,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 6594241,
+          "parameters_without_gradient": 5713,
+          "no_gradient_names": [
+            "cloud.0.weight",
+            "cloud.0.bias",
+            "cloud.2.weight",
+            "cloud.2.bias"
+          ]
+        },
+        {
+          "step": 2,
+          "loss": 0.0561552420258522,
+          "forward_seconds": 1.2239240040071309,
+          "backward_seconds": 4.593759682960808,
+          "optimizer_seconds": 0.012441445956937969,
+          "update_total_seconds": 6.122437604004517,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 6594241,
+          "parameters_without_gradient": 5713,
+          "no_gradient_names": [
+            "cloud.0.weight",
+            "cloud.0.bias",
+            "cloud.2.weight",
+            "cloud.2.bias"
+          ]
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 0.8443400170654058,
+      "peak_allocated_bytes": 8902662144,
+      "peak_reserved_bytes": 9110028288,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation."
+    },
+    {
+      "status": "passed",
+      "model": "B",
+      "precision": "bf16",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 6599954,
+      "registered_trainable_parameters": 6599954,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.0752057433128357,
+          "forward_seconds": 3.470107255037874,
+          "backward_seconds": 10.948908714926802,
+          "optimizer_seconds": 0.024155948078259826,
+          "update_total_seconds": 14.481199858943,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 6594241,
+          "parameters_without_gradient": 5713,
+          "no_gradient_names": [
+            "cloud.0.weight",
+            "cloud.0.bias",
+            "cloud.2.weight",
+            "cloud.2.bias"
+          ]
+        },
+        {
+          "step": 2,
+          "loss": 0.0561324805021286,
+          "forward_seconds": 1.4629978359444067,
+          "backward_seconds": 5.360344736021943,
+          "optimizer_seconds": 0.012802105047740042,
+          "update_total_seconds": 7.119900007965043,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 6594241,
+          "parameters_without_gradient": 5713,
+          "no_gradient_names": [
+            "cloud.0.weight",
+            "cloud.0.bias",
+            "cloud.2.weight",
+            "cloud.2.bias"
+          ]
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 1.0578492489876226,
+      "peak_allocated_bytes": 5721998848,
+      "peak_reserved_bytes": 6421479424,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation.",
+      "fp32_comparison": {
+        "output_relative_mean_abs_difference": 0.004901015154430512,
+        "tracked_gradient_relative_mean_abs_difference": 0.011672097866050484,
+        "loss_relative_difference": 0.00020352973792094544,
+        "tracked_gradient_parameter": "optical_stem.weight",
+        "interpretation": "Descriptive small-batch comparison; no validated universal acceptable threshold. Expert review required."
+      }
+    },
+    {
+      "model": "B",
+      "precision": "fp16",
+      "status": "failed",
+      "reason": "FloatingPointError: Nonfinite loss or output / invalid output shape",
+      "traceback": "Traceback (most recent call last):\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 123, in main\n    result,current=run_case(name,precision,batch,device,a.updates,a.tiny,reference)\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 54, in run_case\n    if pred.shape!=batch['s2_clear'].shape or not torch.isfinite(pred).all() or not torch.isfinite(loss):raise FloatingPointError('Nonfinite loss or output / invalid output shape')\nFloatingPointError: Nonfinite loss or output / invalid output shape\n"
+    },
+    {
+      "status": "passed",
+      "model": "C1",
+      "precision": "fp32",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 8400917,
+      "registered_trainable_parameters": 8400917,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.07621559500694275,
+          "forward_seconds": 1.356022015097551,
+          "backward_seconds": 4.894556734943762,
+          "optimizer_seconds": 0.02116502495482564,
+          "update_total_seconds": 6.31780879793223,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 7520593,
+          "parameters_without_gradient": 880324,
+          "no_gradient_names": [
+            "cloud.0.weight",
+            "cloud.0.bias",
+            "cloud.2.weight",
+            "cloud.2.bias",
+            "fusions.0.rel.0.weight",
+            "fusions.0.rel.0.bias",
+            "fusions.0.rel.2.weight",
+            "fusions.0.rel.2.bias",
+            "fusions.1.rel.0.weight",
+            "fusions.1.rel.0.bias",
+            "fusions.1.rel.2.weight",
+            "fusions.1.rel.2.bias",
+            "fusions.2.rel.0.weight",
+            "fusions.2.rel.0.bias",
+            "fusions.2.rel.2.weight",
+            "fusions.2.rel.2.bias"
+          ]
+        },
+        {
+          "step": 2,
+          "loss": 0.04893161356449127,
+          "forward_seconds": 1.2726880850968882,
+          "backward_seconds": 5.008261809009127,
+          "optimizer_seconds": 0.010721569997258484,
+          "update_total_seconds": 6.576894965022802,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 7520593,
+          "parameters_without_gradient": 880324,
+          "no_gradient_names": [
+            "cloud.0.weight",
+            "cloud.0.bias",
+            "cloud.2.weight",
+            "cloud.2.bias",
+            "fusions.0.rel.0.weight",
+            "fusions.0.rel.0.bias",
+            "fusions.0.rel.2.weight",
+            "fusions.0.rel.2.bias",
+            "fusions.1.rel.0.weight",
+            "fusions.1.rel.0.bias",
+            "fusions.1.rel.2.weight",
+            "fusions.1.rel.2.bias",
+            "fusions.2.rel.0.weight",
+            "fusions.2.rel.0.bias",
+            "fusions.2.rel.2.weight",
+            "fusions.2.rel.2.bias"
+          ]
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 0.8825302580371499,
+      "peak_allocated_bytes": 9052815872,
+      "peak_reserved_bytes": 9353297920,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation."
+    },
+    {
+      "status": "passed",
+      "model": "C1",
+      "precision": "bf16",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 8400917,
+      "registered_trainable_parameters": 8400917,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.07631313055753708,
+          "forward_seconds": 1.6763954409398139,
+          "backward_seconds": 5.241388396010734,
+          "optimizer_seconds": 0.029079644940793514,
+          "update_total_seconds": 6.99545735004358,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 7520593,
+          "parameters_without_gradient": 880324,
+          "no_gradient_names": [
+            "cloud.0.weight",
+            "cloud.0.bias",
+            "cloud.2.weight",
+            "cloud.2.bias",
+            "fusions.0.rel.0.weight",
+            "fusions.0.rel.0.bias",
+            "fusions.0.rel.2.weight",
+            "fusions.0.rel.2.bias",
+            "fusions.1.rel.0.weight",
+            "fusions.1.rel.0.bias",
+            "fusions.1.rel.2.weight",
+            "fusions.1.rel.2.bias",
+            "fusions.2.rel.0.weight",
+            "fusions.2.rel.0.bias",
+            "fusions.2.rel.2.weight",
+            "fusions.2.rel.2.bias"
+          ]
+        },
+        {
+          "step": 2,
+          "loss": 0.04907717928290367,
+          "forward_seconds": 1.4373352500842884,
+          "backward_seconds": 5.415741214994341,
+          "optimizer_seconds": 0.010638455976732075,
+          "update_total_seconds": 7.148242783965543,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 7520593,
+          "parameters_without_gradient": 880324,
+          "no_gradient_names": [
+            "cloud.0.weight",
+            "cloud.0.bias",
+            "cloud.2.weight",
+            "cloud.2.bias",
+            "fusions.0.rel.0.weight",
+            "fusions.0.rel.0.bias",
+            "fusions.0.rel.2.weight",
+            "fusions.0.rel.2.bias",
+            "fusions.1.rel.0.weight",
+            "fusions.1.rel.0.bias",
+            "fusions.1.rel.2.weight",
+            "fusions.1.rel.2.bias",
+            "fusions.2.rel.0.weight",
+            "fusions.2.rel.0.bias",
+            "fusions.2.rel.2.weight",
+            "fusions.2.rel.2.bias"
+          ]
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 1.0531041679205373,
+      "peak_allocated_bytes": 5807544320,
+      "peak_reserved_bytes": 6501171200,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation.",
+      "fp32_comparison": {
+        "output_relative_mean_abs_difference": 0.003426495489959107,
+        "tracked_gradient_relative_mean_abs_difference": 0.011969993453535997,
+        "loss_relative_difference": 0.0012797320258160383,
+        "tracked_gradient_parameter": "optical_stem.weight",
+        "interpretation": "Descriptive small-batch comparison; no validated universal acceptable threshold. Expert review required."
+      }
+    },
+    {
+      "model": "C1",
+      "precision": "fp16",
+      "status": "failed",
+      "reason": "FloatingPointError: Nonfinite loss or output / invalid output shape",
+      "traceback": "Traceback (most recent call last):\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 123, in main\n    result,current=run_case(name,precision,batch,device,a.updates,a.tiny,reference)\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 54, in run_case\n    if pred.shape!=batch['s2_clear'].shape or not torch.isfinite(pred).all() or not torch.isfinite(loss):raise FloatingPointError('Nonfinite loss or output / invalid output shape')\nFloatingPointError: Nonfinite loss or output / invalid output shape\n"
+    },
+    {
+      "status": "passed",
+      "model": "C2",
+      "precision": "fp32",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 8400917,
+      "registered_trainable_parameters": 8400917,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.07617746293544769,
+          "forward_seconds": 1.315065555041656,
+          "backward_seconds": 4.767646586988121,
+          "optimizer_seconds": 0.020851286011748016,
+          "update_total_seconds": 6.158370066084899,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 7526306,
+          "parameters_without_gradient": 874611,
+          "no_gradient_names": [
+            "fusions.0.rel.0.weight",
+            "fusions.0.rel.0.bias",
+            "fusions.0.rel.2.weight",
+            "fusions.0.rel.2.bias",
+            "fusions.1.rel.0.weight",
+            "fusions.1.rel.0.bias",
+            "fusions.1.rel.2.weight",
+            "fusions.1.rel.2.bias",
+            "fusions.2.rel.0.weight",
+            "fusions.2.rel.0.bias",
+            "fusions.2.rel.2.weight",
+            "fusions.2.rel.2.bias"
+          ]
+        },
+        {
+          "step": 2,
+          "loss": 0.04888511449098587,
+          "forward_seconds": 1.2569607750046998,
+          "backward_seconds": 5.005365927936509,
+          "optimizer_seconds": 0.011270768940448761,
+          "update_total_seconds": 6.545966780977324,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 7526306,
+          "parameters_without_gradient": 874611,
+          "no_gradient_names": [
+            "fusions.0.rel.0.weight",
+            "fusions.0.rel.0.bias",
+            "fusions.0.rel.2.weight",
+            "fusions.0.rel.2.bias",
+            "fusions.1.rel.0.weight",
+            "fusions.1.rel.0.bias",
+            "fusions.1.rel.2.weight",
+            "fusions.1.rel.2.bias",
+            "fusions.2.rel.0.weight",
+            "fusions.2.rel.0.bias",
+            "fusions.2.rel.2.weight",
+            "fusions.2.rel.2.bias"
+          ]
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 0.9017244220012799,
+      "peak_allocated_bytes": 9078310400,
+      "peak_reserved_bytes": 9353297920,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation."
+    },
+    {
+      "status": "passed",
+      "model": "C2",
+      "precision": "bf16",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 8400917,
+      "registered_trainable_parameters": 8400917,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.07629886269569397,
+          "forward_seconds": 1.62570755998604,
+          "backward_seconds": 5.30623836198356,
+          "optimizer_seconds": 0.023069185903295875,
+          "update_total_seconds": 7.01249395404011,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 7526306,
+          "parameters_without_gradient": 874611,
+          "no_gradient_names": [
+            "fusions.0.rel.0.weight",
+            "fusions.0.rel.0.bias",
+            "fusions.0.rel.2.weight",
+            "fusions.0.rel.2.bias",
+            "fusions.1.rel.0.weight",
+            "fusions.1.rel.0.bias",
+            "fusions.1.rel.2.weight",
+            "fusions.1.rel.2.bias",
+            "fusions.2.rel.0.weight",
+            "fusions.2.rel.0.bias",
+            "fusions.2.rel.2.weight",
+            "fusions.2.rel.2.bias"
+          ]
+        },
+        {
+          "step": 2,
+          "loss": 0.049009326845407486,
+          "forward_seconds": 1.427979988977313,
+          "backward_seconds": 5.330194371985272,
+          "optimizer_seconds": 0.01148923602886498,
+          "update_total_seconds": 7.050212971982546,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 7526306,
+          "parameters_without_gradient": 874611,
+          "no_gradient_names": [
+            "fusions.0.rel.0.weight",
+            "fusions.0.rel.0.bias",
+            "fusions.0.rel.2.weight",
+            "fusions.0.rel.2.bias",
+            "fusions.1.rel.0.weight",
+            "fusions.1.rel.0.bias",
+            "fusions.1.rel.2.weight",
+            "fusions.1.rel.2.bias",
+            "fusions.2.rel.0.weight",
+            "fusions.2.rel.0.bias",
+            "fusions.2.rel.2.weight",
+            "fusions.2.rel.2.bias"
+          ]
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 1.0582440780708566,
+      "peak_allocated_bytes": 5822433792,
+      "peak_reserved_bytes": 6501171200,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation.",
+      "fp32_comparison": {
+        "output_relative_mean_abs_difference": 0.0035132584091065633,
+        "tracked_gradient_relative_mean_abs_difference": 0.011443146252231149,
+        "loss_relative_difference": 0.001593643836796086,
+        "tracked_gradient_parameter": "optical_stem.weight",
+        "interpretation": "Descriptive small-batch comparison; no validated universal acceptable threshold. Expert review required."
+      }
+    },
+    {
+      "model": "C2",
+      "precision": "fp16",
+      "status": "failed",
+      "reason": "FloatingPointError: Nonfinite loss or output / invalid output shape",
+      "traceback": "Traceback (most recent call last):\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 123, in main\n    result,current=run_case(name,precision,batch,device,a.updates,a.tiny,reference)\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 54, in run_case\n    if pred.shape!=batch['s2_clear'].shape or not torch.isfinite(pred).all() or not torch.isfinite(loss):raise FloatingPointError('Nonfinite loss or output / invalid output shape')\nFloatingPointError: Nonfinite loss or output / invalid output shape\n"
+    },
+    {
+      "status": "passed",
+      "model": "C3",
+      "precision": "fp32",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 8400917,
+      "registered_trainable_parameters": 8400917,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.0762469545006752,
+          "forward_seconds": 1.3082615321036428,
+          "backward_seconds": 4.79334978305269,
+          "optimizer_seconds": 0.019534391001798213,
+          "update_total_seconds": 6.172966329031624,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 8400917,
+          "parameters_without_gradient": 0,
+          "no_gradient_names": []
+        },
+        {
+          "step": 2,
+          "loss": 0.048896804451942444,
+          "forward_seconds": 1.2231582310050726,
+          "backward_seconds": 5.062638756004162,
+          "optimizer_seconds": 0.012838970054872334,
+          "update_total_seconds": 6.577999243978411,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 8400917,
+          "parameters_without_gradient": 0,
+          "no_gradient_names": []
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 0.8917513500200585,
+      "peak_allocated_bytes": 9168350720,
+      "peak_reserved_bytes": 9449766912,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation."
+    },
+    {
+      "status": "passed",
+      "model": "C3",
+      "precision": "bf16",
+      "sample_id": "fall_1_p100",
+      "input_optical_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "input_sar_shape": [
+        1,
+        2,
+        256,
+        256
+      ],
+      "output_shape": [
+        1,
+        13,
+        256,
+        256
+      ],
+      "registered_parameters": 8400917,
+      "registered_trainable_parameters": 8400917,
+      "updates": [
+        {
+          "step": 1,
+          "loss": 0.07637260854244232,
+          "forward_seconds": 1.6135550739709288,
+          "backward_seconds": 5.053740687086247,
+          "optimizer_seconds": 0.020840600947849452,
+          "update_total_seconds": 6.74057718005497,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 8400917,
+          "parameters_without_gradient": 0,
+          "no_gradient_names": []
+        },
+        {
+          "step": 2,
+          "loss": 0.04906397685408592,
+          "forward_seconds": 1.3839282999979332,
+          "backward_seconds": 5.391980655957013,
+          "optimizer_seconds": 0.012449258007109165,
+          "update_total_seconds": 7.051512742065825,
+          "tracked_parameter": "optical_stem.weight",
+          "optimizer_update_changed_parameter": true,
+          "gradient_participating_parameters": 8400917,
+          "parameters_without_gradient": 0,
+          "no_gradient_names": []
+        }
+      ],
+      "inference_latency_seconds_single_unwarmed": 1.0570444779004902,
+      "peak_allocated_bytes": 5879092224,
+      "peak_reserved_bytes": 6557794304,
+      "timing_caveat": "Synchronized wall-clock; first update includes initialization/cold-start effects. Same resident batch; excludes real DataLoader and epoch validation.",
+      "fp32_comparison": {
+        "output_relative_mean_abs_difference": 0.0034355765036604377,
+        "tracked_gradient_relative_mean_abs_difference": 0.011715730470962695,
+        "loss_relative_difference": 0.001647987465337163,
+        "tracked_gradient_parameter": "optical_stem.weight",
+        "interpretation": "Descriptive small-batch comparison; no validated universal acceptable threshold. Expert review required."
+      }
+    },
+    {
+      "model": "C3",
+      "precision": "fp16",
+      "status": "failed",
+      "reason": "FloatingPointError: Nonfinite loss or output / invalid output shape",
+      "traceback": "Traceback (most recent call last):\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 123, in main\n    result,current=run_case(name,precision,batch,device,a.updates,a.tiny,reference)\n  File \"/scratch/rithwik.agarwal.ug24/CRAFT-CR/scripts/phase3_gpu_smoke.py\", line 54, in run_case\n    if pred.shape!=batch['s2_clear'].shape or not torch.isfinite(pred).all() or not torch.isfinite(loss):raise FloatingPointError('Nonfinite loss or output / invalid output shape')\nFloatingPointError: Nonfinite loss or output / invalid output shape\n"
+    }
+  ],
+  "checkpoint_resume": {
+    "status": "passed",
+    "precision": "fp32",
+    "sample_id": "fall_1_p100",
+    "steps_before_checkpoint": 1,
+    "steps_after_resume": 1,
+    "max_weight_absolute_difference": 0.0,
+    "loss_absolute_difference": 0.0,
+    "tolerance": 1e-06,
+    "limitations": "Single repeated batch, no DataLoader/augmentation/epoch transition. Dedicated temporary probe; full trainer resume provenance must also be validated separately."
+  },
+  "native_cuda_parity": "Run phase3_cuda_parity.py separately",
+  "caveat": "Smoke only; do not infer generalization, final hyperparameters, or official benchmark equivalence."
+}
