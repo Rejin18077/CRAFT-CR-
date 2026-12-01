@@ -1,0 +1,103 @@
+{
+  "plan_sha256": "415909c786114f3eb442ed45f5887c4fc34d6868ec44c6af5f3c1a6a52802dc7",
+  "scene_group": "winter:59",
+  "group": 0,
+  "samples": [
+    {
+      "sample_id": "winter_59_p125",
+      "scene_group": "winter:59",
+      "season": "winter",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/winter_59_p125.npz",
+      "sha256": "b1bb7351c7fba25ab20f5a86af46258c909f6353760eeb3c1e0f2d5056546ac3",
+      "content_sha256": "c307428de972271573cf0de7008b03a795f2ba1b723e1e96f8cc42126d42b2ec",
+      "origin": "pinned_mirror:winter/scene_59.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "winter_59_p155",
+      "scene_group": "winter:59",
+      "season": "winter",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/winter_59_p155.npz",
+      "sha256": "e5408f2434e1847a8cda031514fe09c45a29ec1077c4e24ab234517e805e574d",
+      "content_sha256": "363451f936e81041c475cb48250b973039164e3f8512c4235820007908afdc33",
+      "origin": "pinned_mirror:winter/scene_59.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "winter_59_p102",
+      "scene_group": "winter:59",
+      "season": "winter",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/winter_59_p102.npz",
+      "sha256": "9bc2ceb6ec633b8ed01796ca43bad55ce0d1548328abc176d9ea7d60d9465606",
+      "content_sha256": "d69e048474561808767bb87217a08b3b164174694daf0ad8b36e7fc62125b47e",
+      "origin": "pinned_mirror:winter/scene_59.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "winter_59_p120",
+      "scene_group": "winter:59",
+      "season": "winter",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/winter_59_p120.npz",
+      "sha256": "a7e60dd801ad0ee7d72a52652c082d3245b4cc6e7388d61b255f207da4b9674a",
+      "content_sha256": "01ee119086e93fe5ec0a876abb3adb99f569dddb65ab96d53d8b935ce37b74d9",
+      "origin": "pinned_mirror:winter/scene_59.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "winter_59_p146",
+      "scene_group": "winter:59",
+      "season": "winter",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/winter_59_p146.npz",
+      "sha256": "199a1002ee7eda73b2227d211080b70f791cafa4476e811d7d203977511a862e",
+      "content_sha256": "ef6d32e3a495c09500290aefcf42742c92063ed7a338789c5e7cce5f76daae4b",
+      "origin": "pinned_mirror:winter/scene_59.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "winter_59_p115",
+      "scene_group": "winter:59",
+      "season": "winter",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/winter_59_p115.npz",
+      "sha256": "5c2db7183c50d1176d65c38e0d124934527e9e1b5048712a1e64a4543e4d8fcc",
+      "content_sha256": "57fcd3f6aaec6c8f1b39eeec881119280696186141941b5f7318d558ece14238",
+      "origin": "pinned_mirror:winter/scene_59.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "winter_59_p132",
+      "scene_group": "winter:59",
+      "season": "winter",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/winter_59_p132.npz",
+      "sha256": "995093adf6a205eb7c556fc533a093bf6cf325d06db09822f5bfca7e3f97be37",
+      "content_sha256": "a73ce5e7e4573d33c30e0d1c08bdf6a27aee8e5938237672722cc6a5b3c4e5e4",
+      "origin": "pinned_mirror:winter/scene_59.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "winter_59_p114",
+      "scene_group": "winter:59",
+      "season": "winter",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/winter_59_p114.npz",
+      "sha256": "515d7a0104c0dcd65365d6c690d7cd1b8c7f222d5ea50b83bfc5e5965fdd0e30",
+      "content_sha256": "1f5d42eaef635d03635bd092a1a5be78ce74973f1537af1431a074e42fc0a766",
+      "origin": "pinned_mirror:winter/scene_59.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    }
+  ]
+}

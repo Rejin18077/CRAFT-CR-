@@ -1,0 +1,103 @@
+{
+  "plan_sha256": "415909c786114f3eb442ed45f5887c4fc34d6868ec44c6af5f3c1a6a52802dc7",
+  "scene_group": "summer:36",
+  "group": 0,
+  "samples": [
+    {
+      "sample_id": "summer_36_p165",
+      "scene_group": "summer:36",
+      "season": "summer",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/summer_36_p165.npz",
+      "sha256": "97c70e79a4e06d652226400a9a8e30a5c02d82033cf2b376cb19bd4895e85984",
+      "content_sha256": "3f13fc02d276b1654f4fceeccce12616175959d24513ca454c53837d810aa683",
+      "origin": "pinned_mirror:summer/scene_36.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "summer_36_p119",
+      "scene_group": "summer:36",
+      "season": "summer",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/summer_36_p119.npz",
+      "sha256": "e96b975a8acf709478e47450496dd38eb4723684056410dd73afb24f142894f3",
+      "content_sha256": "db20033683f3810eeebff8bab44756f79a6487483e5070c3bcf98309a2a3e366",
+      "origin": "pinned_mirror:summer/scene_36.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "summer_36_p154",
+      "scene_group": "summer:36",
+      "season": "summer",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/summer_36_p154.npz",
+      "sha256": "56642421d2c8331fd7a840a10c46626adf00c39f7186272b4cebd969a39741f5",
+      "content_sha256": "f930f4f8dc460a3b3db75b700081324bf0c7193b38aba82c6db3e33bd0ce8427",
+      "origin": "pinned_mirror:summer/scene_36.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "summer_36_p131",
+      "scene_group": "summer:36",
+      "season": "summer",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/summer_36_p131.npz",
+      "sha256": "2f207afe548928aaf8fece0be520939eee29631e985ef1961dbe95c0e84e994b",
+      "content_sha256": "5bd3b8485c848475a9f513a4c81a1ad435b9c8d11d7c08b977f95bab6c16d75a",
+      "origin": "pinned_mirror:summer/scene_36.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "summer_36_p110",
+      "scene_group": "summer:36",
+      "season": "summer",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/summer_36_p110.npz",
+      "sha256": "6fa85758141023c0d33bf5b03d203cc2fb3497f088f4c780fe8ea8afc3065d3e",
+      "content_sha256": "ef55ba8e1e02ce8f5a47778618e3030735249436a7f777798109f962a9807f8e",
+      "origin": "pinned_mirror:summer/scene_36.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "summer_36_p118",
+      "scene_group": "summer:36",
+      "season": "summer",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/summer_36_p118.npz",
+      "sha256": "d0641f40afea2c2b027eec6ea31d72e4b409421b77d6b30b3958852cb0764101",
+      "content_sha256": "e6a6e22ddd8109154debffd88868f1f0813b7df13fbf31d038478754bf778119",
+      "origin": "pinned_mirror:summer/scene_36.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "summer_36_p155",
+      "scene_group": "summer:36",
+      "season": "summer",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/summer_36_p155.npz",
+      "sha256": "517e664727410c5f9b3f26f82d0c1c6a61f306fe957a53583f3c8ad52bde2498",
+      "content_sha256": "092a7297d6834d4abd6efe28c45049b43dfd55295218e4928eec18bc421719f1",
+      "origin": "pinned_mirror:summer/scene_36.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "summer_36_p153",
+      "scene_group": "summer:36",
+      "season": "summer",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/summer_36_p153.npz",
+      "sha256": "0c22c80be018285e6bfe29c361616fcbcd2794be5d7dae2af7f5c3f50f461510",
+      "content_sha256": "24568dcdf81b28b75e1c9b08204ebbf39b90fb87fb2c2d4c8f625f7df76ddac4",
+      "origin": "pinned_mirror:summer/scene_36.parquet:row_group_0",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    }
+  ]
+}

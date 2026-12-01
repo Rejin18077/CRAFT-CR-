@@ -1,0 +1,103 @@
+{
+  "plan_sha256": "415909c786114f3eb442ed45f5887c4fc34d6868ec44c6af5f3c1a6a52802dc7",
+  "scene_group": "fall:22",
+  "group": 11,
+  "samples": [
+    {
+      "sample_id": "fall_22_p92",
+      "scene_group": "fall:22",
+      "season": "fall",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/fall_22_p92.npz",
+      "sha256": "c55e0b2e220c3c0a1e376b55183f761d308c26584925422ee299432e90db1145",
+      "content_sha256": "26b9d8db702ee980ec2a3f17cef1cd3437ecda7fffd06e7a8bc9530ae4ecd796",
+      "origin": "pinned_mirror:fall/scene_22.parquet:row_group_11",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "fall_22_p95",
+      "scene_group": "fall:22",
+      "season": "fall",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/fall_22_p95.npz",
+      "sha256": "a0d00dd2899b7a3829e26018a7985f94444a65a4131a587f1c522cb75118a297",
+      "content_sha256": "f49018af45c4598d4526fa7fbb1ceefefae3e5be9e1e1f7f3bd1e517a8149c10",
+      "origin": "pinned_mirror:fall/scene_22.parquet:row_group_11",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "fall_22_p98",
+      "scene_group": "fall:22",
+      "season": "fall",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/fall_22_p98.npz",
+      "sha256": "ba2fd5c4a0066a13ff3cdd258e6506bf2d32ee0bc6f937039a3b46a3c5ae90c3",
+      "content_sha256": "7a90bd6fc5f8717452c47c05dacdc0c69f42c432ac0fd672a88036b0a1b324f2",
+      "origin": "pinned_mirror:fall/scene_22.parquet:row_group_11",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "fall_22_p91",
+      "scene_group": "fall:22",
+      "season": "fall",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/fall_22_p91.npz",
+      "sha256": "58deada1d804a1751f932594768be44ed5289587c104339106d6c7e8cfe18bee",
+      "content_sha256": "fb6b5642eeb4079e50fb7564b10d19a2477119bd2f823dd161eded9aa9a740fe",
+      "origin": "pinned_mirror:fall/scene_22.parquet:row_group_11",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "fall_22_p93",
+      "scene_group": "fall:22",
+      "season": "fall",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/fall_22_p93.npz",
+      "sha256": "2fb20b9152c21180348fa4d31ca8aaa687ba0a5d4dfa41033a6dbf0c434d65ed",
+      "content_sha256": "b0fe2593ad44691e6506bf4fe1efbd2b5d6ba08a403451bf98b2f7bfc167d760",
+      "origin": "pinned_mirror:fall/scene_22.parquet:row_group_11",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "fall_22_p94",
+      "scene_group": "fall:22",
+      "season": "fall",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/fall_22_p94.npz",
+      "sha256": "c2fbc6c64905c1c5cc96c46788e020b72cce187031387eb1367ab4ba739b8749",
+      "content_sha256": "5116a88d769a1827a69dd886fb09af963903227c4726a0f29938684c7cb3762d",
+      "origin": "pinned_mirror:fall/scene_22.parquet:row_group_11",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "fall_22_p86",
+      "scene_group": "fall:22",
+      "season": "fall",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/fall_22_p86.npz",
+      "sha256": "1419036b136c968c4908cf5874c02846c31ba01806a11d8a186f8662777e205c",
+      "content_sha256": "93492b3413e143f67e957f2314bf4df498b017e3cb096ff9b79ce1ffcbd14d16",
+      "origin": "pinned_mirror:fall/scene_22.parquet:row_group_11",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    },
+    {
+      "sample_id": "fall_22_p840",
+      "scene_group": "fall:22",
+      "season": "fall",
+      "split": "val",
+      "path": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/phase2b_prepared/samples/fall_22_p840.npz",
+      "sha256": "a33f35d87d08a6ce0930e767acd5c8836edbcf310633dec05a5d1a4c352b2cc1",
+      "content_sha256": "db7e08e115a990177b16898b32663035bb4767e7f6eb8ee194b718dbfdcd60ee",
+      "origin": "pinned_mirror:fall/scene_22.parquet:row_group_11",
+      "status": "candidate_complete_unverified",
+      "source_revision": "67cc2d43724a15167c050dd3060ede0e52d71e55"
+    }
+  ]
+}
