@@ -1,0 +1,33 @@
+{
+  "thresholds": {
+    "strict": [
+      0.1,
+      0.9
+    ],
+    "medium": [
+      0.2,
+      0.8
+    ],
+    "loose": [
+      0.3,
+      0.7
+    ]
+  },
+  "crop": "rows and columns 96:160 of saved 256x256 sample and score",
+  "alignment": "IDs, shapes, bounds and input manifest sample SHA256 checked; score creation provenance has no sample checksums, so source alignment cannot be independently proven. Original CRS/registration unavailable.",
+  "manual": "Five user-painted cloud-only masks; unknown is not clear. One all-clear mask is based on user statement, not independent expert review.",
+  "warnings": "Detector outputs and manual annotations are unverified, selected exploratory data; threshold sensitivity is not accuracy or calibration.",
+  "detector_provenance": {
+    "detector": "Sentinel Hub s2cloudless",
+    "source": "https://github.com/sentinel-hub/sentinel2-cloud-detector",
+    "license": "CC BY-SA 4.0",
+    "input": "cloudy S2 only; 13 bands /10000; original scene metadata unavailable",
+    "params": {
+      "threshold": 0.4,
+      "average_over": 4,
+      "dilation_size": 2,
+      "all_bands": true
+    },
+    "warning": "Independent algorithm is not ground truth. Masks have not been visually or independently verified; predictions may be wrong. Not used for training, hyperparameter selection, or definitive cloud-region metrics."
+  }
+}
