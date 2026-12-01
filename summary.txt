@@ -1,0 +1,15 @@
+16 223s
+32 445s
+48 667s
+64 878s
+80 1051s
+96 1195s
+112 1375s
+128 1596s
+reproduction: largest MAE difference from saved test 3.51e-05
+MAE real SAR 0.0389 | zero SAR 0.0617 | another image's SAR 0.0413 | flat SAR 0.0393
+images where swapped SAR is worse: 114/128, flat worse: 88/128
+M range over test: 0.495 to 0.726, mean corr with brightness 0.940
+scale 1: mean G 0.214, channel sd 0.063; images with both regions 92: G cloud 0.195 clear 0.221, lower under cloud in 92; radar share of fused features cloud 0.232 clear 0.442
+scale 2: mean G 0.238, channel sd 0.054; images with both regions 88: G cloud 0.228 clear 0.242, lower under cloud in 88; radar share of fused features cloud 0.196 clear 0.326
+scale 3: mean G 0.261, channel sd 0.107; images with both regions 79: G cloud 0.265 clear 0.262, lower under cloud in 14; radar share of fused features cloud 0.232 clear 0.363
