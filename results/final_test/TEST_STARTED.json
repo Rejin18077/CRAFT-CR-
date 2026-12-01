@@ -1,0 +1,36 @@
+{
+  "started_utc": "2026-11-24T02:27:37.466275+00:00",
+  "slurm_job": "15916",
+  "checkpoints": {
+    "A1": {
+      "best_epoch": 6,
+      "recorded_val_l1": 0.05220054506207816,
+      "best_pt_sha256": "563d168bd38311eebbc483c6154f9a14a49fb9fc908aa7d48d9c2823ea55548d",
+      "checkpoint": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/outputs/phase4_v1/A1_seed42/best.pt"
+    },
+    "B": {
+      "best_epoch": 20,
+      "recorded_val_l1": 0.037595186884573195,
+      "best_pt_sha256": "34c7903e97cc3255b544e5eeb8f626e63ef12b2038c9a52bd5f1683389421059",
+      "checkpoint": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/outputs/phase4_v1/B_seed42/best.pt"
+    },
+    "C1": {
+      "best_epoch": 6,
+      "recorded_val_l1": 0.041853333270410076,
+      "best_pt_sha256": "9b5e3c6aa05e49e6984f7f17fcaa48bf926306a90577e9f50380d94d4fa9582f",
+      "checkpoint": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/outputs/phase4_v1/C1_seed42/best.pt"
+    },
+    "C2": {
+      "best_epoch": 15,
+      "recorded_val_l1": 0.037169631803408265,
+      "best_pt_sha256": "532f4ffc8ef2c7296ddc615e745ea8288833ebfbc74a9db54023569235af19a4",
+      "checkpoint": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/outputs/phase4_v1/C2_seed42/best.pt"
+    },
+    "C3": {
+      "best_epoch": 18,
+      "recorded_val_l1": 0.04719972705061082,
+      "best_pt_sha256": "c5172374501ce555c4a6b072ae7bff7947dfefe9ba433141e7eba018743bf395",
+      "checkpoint": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/outputs/phase4_v1/C3_seed42/best.pt"
+    }
+  }
+}
