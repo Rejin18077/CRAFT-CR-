@@ -1,0 +1,2 @@
+sample_id,paths,same_content
+spring_1_p100,/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/mirror_pilot/samples/spring_1_p100.npz | /scratch/rithwik.agarwal.ug24/CRAFT-CR/data/seasonal_pilot/samples/spring_1_p100.npz,True

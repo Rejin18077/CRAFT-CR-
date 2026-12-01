@@ -1,0 +1,17 @@
+{
+  "local_npz_files": 245,
+  "unique_sample_ids": 244,
+  "duplicate_id_groups": 1,
+  "same_id_different_array_groups": 0,
+  "duplicate_content_groups": 1,
+  "local_scene_groups": 25,
+  "by_season_files": {
+    "spring": 65,
+    "fall": 60,
+    "summer": 60,
+    "winter": 60
+  },
+  "nonfinite_files": 0,
+  "missing_geospatial_metadata": true,
+  "note": "Source checksums are hashes of local files; not an upstream checksum or proof of physical alignment. IDs deduplicate prior uses across manifests."
+}

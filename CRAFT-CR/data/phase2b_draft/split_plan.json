@@ -1,0 +1,171 @@
+{
+  "status": "DRAFT_NOT_FINAL_NO_TEST_PIXELS_DOWNLOADED",
+  "revision": "67cc2d43724a15167c050dd3060ede0e52d71e55",
+  "author_scene_lists_commit": "5e1f1b58e993645e765b64e10b6e9c7ff828b36f",
+  "target": {
+    "train": 512,
+    "val": 128,
+    "test": 128
+  },
+  "available": {
+    "train": 128,
+    "val": 64
+  },
+  "planned_additions": [
+    {
+      "split": "train",
+      "season": "spring",
+      "scene_id": 26,
+      "scene_group": "spring:26",
+      "requested_samples": 96,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "spring/scene_26.parquet",
+      "parquet_bytes": 2398236102,
+      "parquet_lfs_sha256": "ff46ca55489bf1916c0f2f443fd36d9b9bb3a648b6a3e57d45d5a05b3e21ee03",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "val",
+      "season": "spring",
+      "scene_id": 39,
+      "scene_group": "spring:39",
+      "requested_samples": 16,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "spring/scene_39.parquet",
+      "parquet_bytes": 2621803326,
+      "parquet_lfs_sha256": "913fece2b5f0be82a3aa1b2b0883005b1ccf345154b000f6699c5b8b2fb1d407",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "test",
+      "season": "spring",
+      "scene_id": 40,
+      "scene_group": "spring:40",
+      "requested_samples": 32,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "spring/scene_40.parquet",
+      "parquet_bytes": 1856224040,
+      "parquet_lfs_sha256": "2e2b416e2451a0f226088450841dd73a792328e8054d5047f17f1e7186711e6e",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "train",
+      "season": "summer",
+      "scene_id": 31,
+      "scene_group": "summer:31",
+      "requested_samples": 96,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "summer/scene_31.parquet",
+      "parquet_bytes": 2351596170,
+      "parquet_lfs_sha256": "ca113fdb1f9db476cea9c29ba2fabecef67d978b8729f2bdd1ef6f8f4943c699",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "val",
+      "season": "summer",
+      "scene_id": 36,
+      "scene_group": "summer:36",
+      "requested_samples": 16,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "summer/scene_36.parquet",
+      "parquet_bytes": 2382220702,
+      "parquet_lfs_sha256": "4fcfe992560d06558089b69db97c0a69a5b2966e241f7569a44e9683eed57e35",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "test",
+      "season": "summer",
+      "scene_id": 40,
+      "scene_group": "summer:40",
+      "requested_samples": 32,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "summer/scene_40.parquet",
+      "parquet_bytes": 2581135113,
+      "parquet_lfs_sha256": "30b74415a14f7648ddd7885b9bbd3903f1be2c246aae4b1ac8830c579fcca9a6",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "train",
+      "season": "fall",
+      "scene_id": 19,
+      "scene_group": "fall:19",
+      "requested_samples": 96,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "fall/scene_19.parquet",
+      "parquet_bytes": 2062750810,
+      "parquet_lfs_sha256": "b74842875ccb4a9d10ffc0277b28b64a1fcb30ee5ba564da3f65b569d345dfbb",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "val",
+      "season": "fall",
+      "scene_id": 22,
+      "scene_group": "fall:22",
+      "requested_samples": 16,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "fall/scene_22.parquet",
+      "parquet_bytes": 2258819527,
+      "parquet_lfs_sha256": "69bd66e36f0432f5bfaf00315195025a873fd4e403a02c4ff25802b6938ed041",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "test",
+      "season": "fall",
+      "scene_id": 26,
+      "scene_group": "fall:26",
+      "requested_samples": 32,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "fall/scene_26.parquet",
+      "parquet_bytes": 1890089322,
+      "parquet_lfs_sha256": "e98e136eee975d98007278c9762bcdd652a608df100616f37c5199c4ba24398d",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "train",
+      "season": "winter",
+      "scene_id": 55,
+      "scene_group": "winter:55",
+      "requested_samples": 96,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "winter/scene_55.parquet",
+      "parquet_bytes": 1084652777,
+      "parquet_lfs_sha256": "4b795efc60442201bbca2c86d850be42e50656696ae624899ba16b578f420d41",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "val",
+      "season": "winter",
+      "scene_id": 59,
+      "scene_group": "winter:59",
+      "requested_samples": 16,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "winter/scene_59.parquet",
+      "parquet_bytes": 2276539527,
+      "parquet_lfs_sha256": "309c1aa931fb5e9016168cccf91ee7230c24d70b8d1043731ee945568b1ea3a6",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    },
+    {
+      "split": "test",
+      "season": "winter",
+      "scene_id": 61,
+      "scene_group": "winter:61",
+      "requested_samples": 32,
+      "author_partition": "UnCRtainTS_train",
+      "parquet_path": "winter/scene_61.parquet",
+      "parquet_bytes": 1736153270,
+      "parquet_lfs_sha256": "fe051420305ab9067b51fa19f928a489fd38ef9923de3040ab6c3ee9ce025fb5",
+      "selection": "smallest unused numeric scene IDs per season; assigned train, val, test in ascending order; no model scores used"
+    }
+  ],
+  "test_rule": "New candidate test scenes exclude every scene in the local prior-use inventory and are chosen without model output or evaluation; geographic independence and source split equivalence remain unverified.",
+  "sample_selection": "Within each new scene select the earliest and latest row groups that each contain at least half the requested count, then hash-rank patch IDs with a fixed seed within each group; exact samples are not selected until metadata retrieval. Fail if there are fewer than two eligible groups rather than silently substitute. This is not representative random sampling of all scene patches.",
+  "warning": "Incomplete draft, not a finalized test split; original geographic/band/nodata metadata unavailable; all candidate scenes are author-loader training partition, not official test. Geographic and checkpoint-split independence are unverified.",
+  "frozen_sha256": {
+    "data/phase2b_draft/sample_inventory.csv": "61b279fad707bda6336f80b40f9ab0be3931e82d9fb44a18631c804c3683a79a",
+    "data/phase2b_draft/mirror_tree_67cc2d43724a.json": "3b6c7b2d1d4c1e6be4275f62e623d83236dcf5f476340cb8f95e19dff739e26f",
+    "data/phase2b_draft/train_manifest.csv": "0630a6a8a2456cd6668859ff401d73bb6686e6072ecfb5d475c6926e22f48e6b",
+    "data/phase2b_draft/val_manifest.csv": "00685b6fa4e19517cb530ccb3850788e1606f931d0a253f76713f157c4d2f761",
+    "data/phase2b_draft/test_manifest.csv": "b7da40d8df394c78ea6d7c6df136ed81018227ed74600362aecf93283bb8cf48",
+    "external/UnCRtainTS/data/dataLoader.py": "4ff4f31d03d4e46916533766aa98ffff0be71b820063877e1acfac5056914b6f"
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "scene_group": "spring:26",
+    "total_rows": 720,
+    "row_groups": 12,
+    "eligible_groups": [
+      0,
+      10
+    ],
+    "selected_group_rows": [
+      64,
+      64
+    ],
+    "compressed_selected_groups_bytes": 426425786,
+    "requested_samples": 96
+  },
+  {
+    "scene_group": "spring:39",
+    "total_rows": 818,
+    "row_groups": 13,
+    "eligible_groups": [
+      0,
+      12
+    ],
+    "selected_group_rows": [
+      64,
+      50
+    ],
+    "compressed_selected_groups_bytes": 365889288,
+    "requested_samples": 16
+  },
+  {
+    "scene_group": "spring:40",
+    "total_rows": 563,
+    "row_groups": 9,
+    "eligible_groups": [
+      0,
+      8
+    ],
+    "selected_group_rows": [
+      64,
+      51
+    ],
+    "compressed_selected_groups_bytes": 378876909,
+    "requested_samples": 32
+  },
+  {
+    "scene_group": "summer:31",
+    "total_rows": 775,
+    "row_groups": 13,
+    "eligible_groups": [
+      0,
+      11
+    ],
+    "selected_group_rows": [
+      64,
+      64
+    ],
+    "compressed_selected_groups_bytes": 388640656,
+    "requested_samples": 96
+  },
+  {
+    "scene_group": "summer:36",
+    "total_rows": 757,
+    "row_groups": 12,
+    "eligible_groups": [
+      0,
+      11
+    ],
+    "selected_group_rows": [
+      64,
+      53
+    ],
+    "compressed_selected_groups_bytes": 369261179,
+    "requested_samples": 16
+  },
+  {
+    "scene_group": "summer:40",
+    "total_rows": 846,
+    "row_groups": 14,
+    "eligible_groups": [
+      0,
+      12
+    ],
+    "selected_group_rows": [
+      64,
+      64
+    ],
+    "compressed_selected_groups_bytes": 390232975,
+    "requested_samples": 32
+  },
+  {
+    "scene_group": "fall:19",
+    "total_rows": 639,
+    "row_groups": 10,
+    "eligible_groups": [
+      0,
+      9
+    ],
+    "selected_group_rows": [
+      64,
+      63
+    ],
+    "compressed_selected_groups_bytes": 409192994,
+    "requested_samples": 96
+  },
+  {
+    "scene_group": "fall:22",
+    "total_rows": 716,
+    "row_groups": 12,
+    "eligible_groups": [
+      0,
+      11
+    ],
+    "selected_group_rows": [
+      64,
+      12
+    ],
+    "compressed_selected_groups_bytes": 239332929,
+    "requested_samples": 16
+  },
+  {
+    "scene_group": "fall:26",
+    "total_rows": 575,
+    "row_groups": 9,
+    "eligible_groups": [
+      0,
+      8
+    ],
+    "selected_group_rows": [
+      64,
+      63
+    ],
+    "compressed_selected_groups_bytes": 417201740,
+    "requested_samples": 32
+  },
+  {
+    "scene_group": "winter:55",
+    "total_rows": 342,
+    "row_groups": 6,
+    "eligible_groups": [
+      0,
+      4
+    ],
+    "selected_group_rows": [
+      64,
+      64
+    ],
+    "compressed_selected_groups_bytes": 406352715,
+    "requested_samples": 96
+  },
+  {
+    "scene_group": "winter:59",
+    "total_rows": 710,
+    "row_groups": 12,
+    "eligible_groups": [
+      0,
+      10
+    ],
+    "selected_group_rows": [
+      64,
+      64
+    ],
+    "compressed_selected_groups_bytes": 408549873,
+    "requested_samples": 16
+  },
+  {
+    "scene_group": "winter:61",
+    "total_rows": 556,
+    "row_groups": 9,
+    "eligible_groups": [
+      0,
+      8
+    ],
+    "selected_group_rows": [
+      64,
+      44
+    ],
+    "compressed_selected_groups_bytes": 337088709,
+    "requested_samples": 32
+  }
+]

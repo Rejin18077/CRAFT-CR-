@@ -1,0 +1,26 @@
+scene_group,season,scene_id,unique_samples,file_count,author_loader_partition,prior_uses,geographic_independence
+fall:1,fall,1,8,8,train,c3_larger_pilot:train | c3_pilot_training:train | seasonal_pilot:train,unverified
+fall:11,fall,11,16,16,train,c3_larger_pilot:train,unverified
+fall:14,fall,14,16,16,train,c3_larger_pilot:val,unverified
+fall:3,fall,3,8,8,train,c3_larger_pilot:train | c3_pilot_training:train | seasonal_pilot:train,unverified
+fall:4,fall,4,4,4,train,c3_exploratory:checkpoint_selection | c3_pilot_training:val | seasonal_pilot:val,unverified
+fall:6,fall,6,8,8,train,c3_exploratory:new_scene_holdout,unverified
+spring:1,spring,1,9,10,train,c3_larger_pilot:train | c3_pilot_training:train | seasonal_pilot:train | viewer_pilot:train,unverified
+spring:15,spring,15,8,8,train,c3_exploratory:new_scene_holdout,unverified
+spring:17,spring,17,1,1,val,viewer_pilot:val,unverified
+spring:21,spring,21,16,16,train,c3_larger_pilot:val,unverified
+spring:6,spring,6,9,9,train,c3_larger_pilot:train | c3_pilot_training:train | seasonal_pilot:train | viewer_pilot:train,unverified
+spring:8,spring,8,5,5,train,c3_exploratory:checkpoint_selection | c3_pilot_training:val | seasonal_pilot:val,unverified
+spring:9,spring,9,16,16,train,c3_larger_pilot:train,unverified
+summer:11,summer,11,4,4,train,c3_exploratory:checkpoint_selection | c3_pilot_training:val | seasonal_pilot:val,unverified
+summer:15,summer,15,8,8,train,c3_exploratory:new_scene_holdout,unverified
+summer:25,summer,25,16,16,train,c3_larger_pilot:train,unverified
+summer:27,summer,27,16,16,train,c3_larger_pilot:val,unverified
+summer:4,summer,4,8,8,train,c3_larger_pilot:train | c3_pilot_training:train | seasonal_pilot:train,unverified
+summer:7,summer,7,8,8,train,c3_larger_pilot:train | c3_pilot_training:train | seasonal_pilot:train,unverified
+winter:21,winter,21,8,8,train,c3_larger_pilot:train | c3_pilot_training:train | seasonal_pilot:train,unverified
+winter:25,winter,25,4,4,train,c3_exploratory:checkpoint_selection | c3_pilot_training:val | seasonal_pilot:val,unverified
+winter:42,winter,42,8,8,train,c3_exploratory:new_scene_holdout,unverified
+winter:47,winter,47,16,16,train,c3_larger_pilot:train,unverified
+winter:49,winter,49,16,16,train,c3_larger_pilot:val,unverified
+winter:8,winter,8,8,8,train,c3_larger_pilot:train | c3_pilot_training:train | seasonal_pilot:train,unverified
