@@ -1,0 +1,10 @@
+batch_size: 1
+channels: 8
+device: cpu
+epochs: 1
+learning_rate: 0.0001
+manifest: outputs/geotiff_smoke/manifest.csv
+mode: pilot
+model: C3
+output_dir: outputs/geotiff_smoke/run
+seed: 42

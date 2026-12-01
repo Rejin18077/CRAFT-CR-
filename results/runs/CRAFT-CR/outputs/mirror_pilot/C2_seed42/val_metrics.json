@@ -1,0 +1,21 @@
+{
+  "split": "val",
+  "mode": "mirror_pilot",
+  "mask_metrics": "Only calculated when an independent evaluation mask is supplied; otherwise NaN",
+  "samples": [
+    {
+      "mae": 0.386100709438324,
+      "rmse": 0.4389336109161377,
+      "psnr": 7.1520233154296875,
+      "sam_degrees": 29.22580337524414,
+      "ssim": 0.374635249376297,
+      "ndvi_mae": 0.7446508407592773,
+      "ndvi_rmse": 0.7460235357284546,
+      "cloud_mae": NaN,
+      "cloud_psnr": NaN,
+      "clear_mae": NaN,
+      "sample_id": "spring_17_p100",
+      "roi": "spring:17"
+    }
+  ]
+}

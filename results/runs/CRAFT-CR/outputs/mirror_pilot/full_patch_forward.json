@@ -1,0 +1,44 @@
+[
+  {
+    "model": "A1_official_checkpoint",
+    "parameters": 6943884,
+    "input_shape": [
+      1,
+      13,
+      256,
+      256
+    ],
+    "output_shape": [
+      1,
+      13,
+      256,
+      256
+    ],
+    "finite": true,
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "peak_allocated_bytes": 868385280,
+    "seconds_including_first_run": 0.4282928940374404,
+    "note": "Single real validation sample, no warmup; not a latency benchmark or performance evaluation."
+  },
+  {
+    "model": "C3_proposed_full",
+    "parameters": 8400917,
+    "input_shape": [
+      1,
+      13,
+      256,
+      256
+    ],
+    "output_shape": [
+      1,
+      13,
+      256,
+      256
+    ],
+    "finite": true,
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "peak_allocated_bytes": 275574272,
+    "seconds_including_first_run": 2.277331041987054,
+    "note": "Single real validation sample, no warmup; not a latency benchmark or performance evaluation."
+  }
+]

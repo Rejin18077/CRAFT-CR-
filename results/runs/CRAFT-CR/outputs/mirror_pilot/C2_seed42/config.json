@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "mode": "mirror_pilot",
+  "model": "C2",
+  "manifest": "data/mirror_pilot/manifest.csv",
+  "crop_size": 32,
+  "channels": 8,
+  "blocks": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "heads": [
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "scales": [
+    3
+  ],
+  "batch_size": 1,
+  "epochs": 1,
+  "learning_rate": 0.0001,
+  "device": "cuda",
+  "threads": 2,
+  "output_dir": "outputs/mirror_pilot/C2_seed42"
+}

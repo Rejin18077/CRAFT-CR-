@@ -1,0 +1,4 @@
+season,scene_id,roi,split
+ROIs1158_spring,1,roi1,train
+ROIs1158_spring,2,roi2,train
+ROIs1158_spring,3,roi3,test

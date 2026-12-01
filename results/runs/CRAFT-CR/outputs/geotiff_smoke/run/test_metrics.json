@@ -1,0 +1,21 @@
+{
+  "split": "test",
+  "mode": "pilot",
+  "mask_metrics": "Only calculated when an independent evaluation mask is supplied; otherwise NaN",
+  "samples": [
+    {
+      "mae": 0.35153791308403015,
+      "rmse": 0.4307970702648163,
+      "psnr": 7.314544677734375,
+      "sam_degrees": 41.23231506347656,
+      "ssim": -0.0009138351888395846,
+      "ndvi_mae": 0.5852527022361755,
+      "ndvi_rmse": 0.698794424533844,
+      "cloud_mae": NaN,
+      "cloud_psnr": NaN,
+      "clear_mae": NaN,
+      "sample_id": "ROIs1158_spring_3_p1",
+      "roi": "roi3"
+    }
+  ]
+}

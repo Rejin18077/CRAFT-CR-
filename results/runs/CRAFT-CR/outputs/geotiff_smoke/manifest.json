@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "val_fraction": 0.1,
+  "source_split_file": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/outputs/geotiff_smoke/rois.csv",
+  "split_sha256": "486374a9ef08c2bef29fbb7a2ee71403a138419b3875039004f7d5900a8eef33",
+  "counts": {
+    "train": 1,
+    "val": 1,
+    "test": 1
+  },
+  "available_counts": {
+    "train": 1,
+    "val": 1,
+    "test": 1
+  },
+  "max_per_train_roi": null,
+  "coverage_balance": "not evaluated: independent coverage metadata required",
+  "roi_counts": {
+    "train": 1,
+    "val": 1,
+    "test": 1
+  },
+  "warning": "User must verify supplied ROI split file matches the intended official release; no split equivalence is assumed."
+}
