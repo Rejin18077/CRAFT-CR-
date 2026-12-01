@@ -1,0 +1,12 @@
+{
+  "status": "candidate_hash_frozen_geographic_and_source_unverified",
+  "manifest_sha256": {
+    "train": "8bb0c2af8e1dc6f810ae1a614d976ba9428e13019572cebfd47b685569155c7a",
+    "val": "c4f1728acb4c28e172ea801a50a557d48ed626424bc3aaa4e175ce4be4032c27",
+    "test": "e182014e76a0baa1e90309ccadc97b4e65a641ec7b15df9b67cd5c1f71c87fa5"
+  },
+  "plan_sha256": "415909c786114f3eb442ed45f5887c4fc34d6868ec44c6af5f3c1a6a52802dc7",
+  "prior_inventory_sha256": "61b279fad707bda6336f80b40f9ab0be3931e82d9fb44a18631c804c3683a79a",
+  "mirror_tree_sha256": "3b6c7b2d1d4c1e6be4275f62e623d83236dcf5f476340cb8f95e19dff739e26f",
+  "description": "Hash freeze detects changes; it does not make files immutable or certify official test status."
+}
