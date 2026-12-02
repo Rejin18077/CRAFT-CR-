@@ -1,0 +1,13 @@
+threads=32 train sample 0: 10.89s l1=0.1925
+threads=32 train sample 1: 11.34s l1=0.1989
+threads=32 train sample 2: 11.78s l1=0.5423
+threads=32 train sample 3: 10.09s l1=0.4947
+threads=32 validation sample: 1.49s
+peak memory so far: 21.5 GiB
+threads=16 train sample 0: 5.49s l1=0.2559
+threads=16 train sample 1: 4.85s l1=0.2181
+threads=16 train sample 2: 5.14s l1=0.3942
+threads=16 train sample 3: 5.05s l1=0.3581
+threads=16 validation sample: 1.61s
+peak memory so far: 21.5 GiB
+BENCH_DONE
