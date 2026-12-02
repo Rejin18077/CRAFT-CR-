@@ -1,0 +1,47 @@
+experiment_ready: true
+mode: phase2b_mirror
+model: CRFL
+train_manifest: data/phase2b_prepared/train_manifest.csv
+val_manifest: data/phase2b_prepared/val_manifest.csv
+test_manifest: data/phase2b_prepared/test_manifest.csv
+expected_counts:
+  train: 512
+  val: 128
+  test: 128
+crop_size: 256
+input_mask_policy: none
+augment: true
+seed: 42
+# Published CR-former-L settings; only the channel counts change from 3 to 13.
+network_g:
+  inp_channels: 13
+  out_channels: 13
+  dim: 48
+  num_blocks: [4, 6, 6, 8]
+  num_refinement_blocks: 4
+  heads: [1, 2, 4, 8]
+  ffn_expansion_factor: 2.66
+  bias: false
+  LayerNorm_type: WithBias
+# CR_Former_Net.py from github.com/wuyang2691/CR-former at commit 99a145b, reviewed 2026-11-28.
+crformer_arch_sha256: 2f8c920a7b198b2e7f5ab6f2f43cb0839acb4c05dabadb7c1ff6f0aa1a002247
+data_caveat: Reserved mirror subset, not an official benchmark; geography, registration,
+  band order and nodata remain unverified.
+prior_use_inventory: data/phase2b_draft/sample_inventory.csv
+manifest_freeze: data/phase2b_prepared/manifest_freeze.json
+device: cpu
+output_dir: outputs/phase4_v1/CRFL_cpu_seed42
+batch_size: 1
+accumulate_steps: 2
+epochs: 20
+fixed_budget: true
+learning_rate: 0.0001
+weight_decay: 0.0001
+milestones: [10, 16]
+lr_gamma: 0.5
+amp: false
+workers: 0
+threads: 16
+loss_weights: {}
+gradient_clip: 5.0
+progress_every: 32
