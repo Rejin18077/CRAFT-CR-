@@ -1,0 +1,6 @@
+{
+  "warning": "Small selected mirror subset, 64x64 center crops, ten epochs, seed 42; not a benchmark. No reliable independent cloud masks. Different model parameter counts. Original test and validation sets untouched. Geospatial metadata and registration not independently verified.",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+  "torch_version": "2.8.0+cu128",
+  "manifest": "/scratch/rithwik.agarwal.ug24/CRAFT-CR/data/seasonal_pilot/manifest.csv"
+}

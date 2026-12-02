@@ -1,0 +1,5 @@
+{
+  "source": "https://github.com/PatrickTUM/UnCRtainTS/blob/5e1f1b58e993645e765b64e10b6e9c7ff828b36f/model/src/learning/metrics.py",
+  "aggregation": "mean of per-image metric results",
+  "limitations": "Selected 64x64 validation crops from author training scenes, no original georeferencing or reliable nodata masks. Raw un-clamped predictions. No official test or benchmark claim."
+}

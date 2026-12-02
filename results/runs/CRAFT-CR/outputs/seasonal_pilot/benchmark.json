@@ -1,0 +1,80 @@
+[
+  {
+    "model": "A1",
+    "parameters": 6943884,
+    "median_latency_ms": 25.607820542063564,
+    "peak_allocated_bytes": 98894336,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "batch_size": 1,
+    "height": 64,
+    "width": 64,
+    "dtype": "float32",
+    "macs": null,
+    "flops": null
+  },
+  {
+    "model": "B",
+    "parameters": 6599954,
+    "median_latency_ms": 52.68468294525519,
+    "peak_allocated_bytes": 48097792,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "batch_size": 1,
+    "height": 64,
+    "width": 64,
+    "dtype": "float32",
+    "macs": null,
+    "flops": null
+  },
+  {
+    "model": "C1",
+    "parameters": 8400917,
+    "median_latency_ms": 53.32356452709064,
+    "peak_allocated_bytes": 78203392,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "batch_size": 1,
+    "height": 64,
+    "width": 64,
+    "dtype": "float32",
+    "macs": null,
+    "flops": null
+  },
+  {
+    "model": "C2",
+    "parameters": 8400917,
+    "median_latency_ms": 53.4086559782736,
+    "peak_allocated_bytes": 78202368,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "batch_size": 1,
+    "height": 64,
+    "width": 64,
+    "dtype": "float32",
+    "macs": null,
+    "flops": null
+  },
+  {
+    "model": "C3",
+    "parameters": 8400917,
+    "median_latency_ms": 53.31994401058182,
+    "peak_allocated_bytes": 78202368,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "batch_size": 1,
+    "height": 64,
+    "width": 64,
+    "dtype": "float32",
+    "macs": null,
+    "flops": null
+  },
+  {
+    "model": "C7_SAM",
+    "parameters": 8400917,
+    "median_latency_ms": 53.67659003240988,
+    "peak_allocated_bytes": 78202368,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb",
+    "batch_size": 1,
+    "height": 64,
+    "width": 64,
+    "dtype": "float32",
+    "macs": null,
+    "flops": null
+  }
+]

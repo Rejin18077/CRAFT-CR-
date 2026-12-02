@@ -1,0 +1,52 @@
+Experiment A1
+epoch 2: train=0.051792, validation=0.062906
+epoch 3: train=0.046425, validation=0.069433
+epoch 4: train=0.044841, validation=0.054224
+epoch 5: train=0.044966, validation=0.059448
+epoch 6: train=0.040233, validation=0.058847
+epoch 7: train=0.037858, validation=0.054570
+epoch 8: train=0.036691, validation=0.060908
+epoch 9: train=0.039207, validation=0.049850
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/A1
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment B
+epoch 2: train=0.053723, validation=0.074537
+epoch 3: train=0.049340, validation=0.095937
+epoch 4: train=0.046214, validation=0.075032
+epoch 5: train=0.049534, validation=0.076739
+epoch 6: train=0.044540, validation=0.066484
+epoch 7: train=0.043023, validation=0.064482
+epoch 8: train=0.041201, validation=0.072707
+epoch 9: train=0.041301, validation=0.064450
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/B
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment C1
+epoch 2: train=0.052878, validation=0.079359
+epoch 3: train=0.046437, validation=0.082380
+epoch 4: train=0.043182, validation=0.079479
+epoch 5: train=0.051487, validation=0.077643
+epoch 6: train=0.046230, validation=0.064778
+epoch 7: train=0.042493, validation=0.062809
+epoch 8: train=0.037075, validation=0.062269
+epoch 9: train=0.038597, validation=0.059922
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/C1
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment C2
+epoch 2: train=0.051569, validation=0.068626
+epoch 3: train=0.048472, validation=0.077048
+epoch 4: train=0.044763, validation=0.083715
+epoch 5: train=0.051551, validation=0.075805
+epoch 6: train=0.045644, validation=0.064931
+epoch 7: train=0.042096, validation=0.061434
+epoch 8: train=0.039064, validation=0.063931
+epoch 9: train=0.038975, validation=0.058783
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/C2
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment C3
+epoch 2: train=0.051176, validation=0.070063
+epoch 3: train=0.049425, validation=0.078645
+epoch 4: train=0.044786, validation=0.079180
+epoch 5: train=0.050936, validation=0.070883
+epoch 6: train=0.044835, validation=0.062570
+epoch 7: train=0.041882, validation=0.061346
+[2026-11-14T02:44:10.374] error: *** JOB 13408 ON cn03 CANCELLED AT 2026-11-14T02:44:10 DUE to SIGNAL Terminated ***

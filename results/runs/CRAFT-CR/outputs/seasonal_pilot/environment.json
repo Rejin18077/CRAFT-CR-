@@ -1,0 +1,44 @@
+{
+  "python": "3.9.21 (main, Feb 10 2025, 00:00:00) \n[GCC 11.5.0 20240719 (Red Hat 11.5.0-5)]",
+  "torch": "2.8.0+cu128",
+  "torch_cuda_build": "12.8",
+  "utc_recorded": "2026-11-13T20:58:52.423155+00:00",
+  "attcr_commit": "677bac805e20d6f067826b4df030dfbda477dc06",
+  "author_loader_commit": "5e1f1b58e993645e765b64e10b6e9c7ff828b36f",
+  "config": {
+    "seed": 42,
+    "mode": "mirror_pilot",
+    "model": "C3",
+    "manifest": "data/seasonal_pilot/manifest.csv",
+    "crop_size": 64,
+    "channels": 48,
+    "blocks": [
+      1,
+      2,
+      8,
+      2,
+      1
+    ],
+    "heads": [
+      2,
+      2,
+      8,
+      2,
+      2
+    ],
+    "scales": [
+      3,
+      5
+    ],
+    "batch_size": 1,
+    "epochs": 10,
+    "learning_rate": 0.0001,
+    "device": "cuda",
+    "threads": 2,
+    "output_dir": "outputs/seasonal_pilot/C3"
+  },
+  "job_id": "13408",
+  "account": "general",
+  "partition": "rtx",
+  "gpu_type": "NVIDIA RTX PRO 6000 Blackwell MIG 1g.24gb"
+}

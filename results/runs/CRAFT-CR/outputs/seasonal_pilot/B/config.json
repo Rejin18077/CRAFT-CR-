@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "mode": "mirror_pilot",
+  "model": "B",
+  "manifest": "data/seasonal_pilot/manifest.csv",
+  "crop_size": 64,
+  "channels": 48,
+  "blocks": [
+    1,
+    2,
+    8,
+    2,
+    1
+  ],
+  "heads": [
+    2,
+    2,
+    8,
+    2,
+    2
+  ],
+  "scales": [
+    3,
+    5
+  ],
+  "batch_size": 1,
+  "epochs": 10,
+  "learning_rate": 0.0001,
+  "device": "cuda",
+  "threads": 2,
+  "output_dir": "outputs/seasonal_pilot/B"
+}

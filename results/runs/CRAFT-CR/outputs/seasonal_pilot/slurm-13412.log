@@ -1,0 +1,40 @@
+Experiment A1
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/A1
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment B
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/B
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment C1
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/C1
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment C2
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/C2
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment C3
+epoch 8: train=0.039439, validation=0.063499
+epoch 9: train=0.038732, validation=0.057308
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/C3
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+Experiment C7_SAM
+epoch 2: train=0.069233, validation=0.067765
+epoch 3: train=0.064422, validation=0.076236
+epoch 4: train=0.059908, validation=0.076008
+epoch 5: train=0.065895, validation=0.068322
+epoch 6: train=0.059783, validation=0.058428
+epoch 7: train=0.057621, validation=0.061189
+epoch 8: train=0.053028, validation=0.059237
+epoch 9: train=0.053881, validation=0.059000
+16 mirror_pilot samples evaluated; saved to outputs/seasonal_pilot/C7_SAM
+Saved held-out subset metrics; comparison is preliminary, no statistical claim.
+{'model': 'A1', 'parameters': 6943884, 'median_latency_ms': 25.607820542063564, 'peak_allocated_bytes': 98894336, 'device': 'NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb', 'batch_size': 1, 'height': 64, 'width': 64, 'dtype': 'float32', 'macs': None, 'flops': None}
+{'model': 'B', 'parameters': 6599954, 'median_latency_ms': 52.68468294525519, 'peak_allocated_bytes': 48097792, 'device': 'NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb', 'batch_size': 1, 'height': 64, 'width': 64, 'dtype': 'float32', 'macs': None, 'flops': None}
+{'model': 'C1', 'parameters': 8400917, 'median_latency_ms': 53.32356452709064, 'peak_allocated_bytes': 78203392, 'device': 'NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb', 'batch_size': 1, 'height': 64, 'width': 64, 'dtype': 'float32', 'macs': None, 'flops': None}
+{'model': 'C2', 'parameters': 8400917, 'median_latency_ms': 53.4086559782736, 'peak_allocated_bytes': 78202368, 'device': 'NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb', 'batch_size': 1, 'height': 64, 'width': 64, 'dtype': 'float32', 'macs': None, 'flops': None}
+{'model': 'C3', 'parameters': 8400917, 'median_latency_ms': 53.31994401058182, 'peak_allocated_bytes': 78202368, 'device': 'NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb', 'batch_size': 1, 'height': 64, 'width': 64, 'dtype': 'float32', 'macs': None, 'flops': None}
+{'model': 'C7_SAM', 'parameters': 8400917, 'median_latency_ms': 53.67659003240988, 'peak_allocated_bytes': 78202368, 'device': 'NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb', 'batch_size': 1, 'height': 64, 'width': 64, 'dtype': 'float32', 'macs': None, 'flops': None}
+{'model': 'A1', 'samples': 16, 'RMSE': 0.05862322403118014, 'MAE': 0.04985040595056489, 'PSNR': 26.124146103858948, 'SAM': 15.39766551554203, 'SSIM': 0.7270150147378445}
+{'model': 'B', 'samples': 16, 'RMSE': 0.07443129655439407, 'MAE': 0.06444999761879444, 'PSNR': 24.323141634464264, 'SAM': 18.684420734643936, 'SSIM': 0.6885590422898531}
+{'model': 'C1', 'samples': 16, 'RMSE': 0.0694509344175458, 'MAE': 0.05992167314980179, 'PSNR': 24.808423340320587, 'SAM': 17.42333099246025, 'SSIM': 0.719172372482717}
+{'model': 'C2', 'samples': 16, 'RMSE': 0.06808168604038656, 'MAE': 0.05878314014989883, 'PSNR': 24.760852336883545, 'SAM': 17.99557673931122, 'SSIM': 0.7098304554820061}
+{'model': 'C3', 'samples': 16, 'RMSE': 0.06652572855819017, 'MAE': 0.057308130082674325, 'PSNR': 25.077393174171448, 'SAM': 17.735803693532944, 'SSIM': 0.7128703836351633}
+{'model': 'C7_SAM', 'samples': 16, 'RMSE': 0.06778176815714687, 'MAE': 0.05842846259474754, 'PSNR': 24.98242825269699, 'SAM': 17.413483425974846, 'SSIM': 0.6985186990350485}
