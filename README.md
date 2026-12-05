@@ -40,3 +40,18 @@ python -m pytest -q
 ```
 
 For the comparison project, run `cd CRAFT-CR && PYTHONPATH=src python -m pytest -q` from the repository root. Some tests require external code, original data or saved checkpoints and cannot pass without those artifacts. The dataset, model weights and upstream repositories are not included in this repository. See [data and prerequisites](docs/data-and-prerequisites.md) before training or evaluating.
+
+## Selected results
+
+The following results are from the seed-42 run with 512 training triplets, 20 epochs and four test scenes. MAE is lower-is-better; PSNR and SSIM are higher-is-better, and SAM is lower-is-better. These figures are not directly comparable with published full-dataset results.
+
+| Model | Inputs | Validation MAE | Test MAE | Test PSNR | Test SAM | Test SSIM |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| CR-Former-L, 13 bands | Optical | 0.0538 | 0.0540 | 23.75 | 14.48 | 0.565 |
+| ATT-CR (A1) | Optical + radar | 0.0522 | 0.0433 | 25.36 | 9.74 | 0.786 |
+| B | Optical + radar | 0.0376 | 0.0498 | 25.09 | 10.17 | 0.766 |
+| C1 | Optical + radar | 0.0419 | 0.0434 | 25.34 | 10.71 | 0.771 |
+| C2 | Optical + radar | 0.0372 | 0.0389 | 26.16 | 8.80 | 0.787 |
+| C3 | Optical + radar | 0.0472 | 0.0389 | 26.29 | 8.99 | 0.774 |
+
+The [run index](results/RUNS.md) records the source runs and additional caveats; see [experiments and interpretation](docs/experiments.md) for how to navigate the evidence.
