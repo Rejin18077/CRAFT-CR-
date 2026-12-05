@@ -1,5 +1,7 @@
 # CRAFT-CR: experimental research project
 
+> Historical research notes: commands and status statements describe earlier experiments. See the [repository README](../README.md) for the current entry point and availability of data and weights.
+
 CRAFT-CR tests the hypothesis that cloud-aware, reliability-gated SAR–optical fusion can improve 13-band cloud removal. **No such improvement has been established.** Synthetic checks and a tiny real-data GPU pilot have run; they are software checks, not benchmark results. Start with [the notebook](notebooks/CRAFT_CR_Experiments.ipynb).
 
 ## Run the lightweight workflow
