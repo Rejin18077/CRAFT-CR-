@@ -59,3 +59,12 @@ The [run index](results/RUNS.md) records the source runs and additional caveats;
 ## Gate analysis
 
 The C2 gate was checked on 128 test images. Replacing radar with its per-image flat average changed test MAE from 0.0389 to 0.0393; the gate did not show the intended preference for radar under clouds. The [analysis script](analysis/gate_check.py) and [saved summaries](results/gate_check/) are provided, but reproducing this check requires the original checkpoints and data.
+
+## Further reading
+
+- [Comparison project guide](CRAFT-CR/PROJECT_GUIDE.md) and [proposed model guide](CRAFT-CR-Proposed/PROJECT_GUIDE.md): detailed historical workflows and research limitations.
+- [Project handover](docs/CRAFT_CR_PROJECT_HANDOVER.md) and [complete project report](CRAFT-CR/reports/CRAFT_CR_complete_project_report.md).
+- [Presentation and video notes](docs/presentation-and-video.md), including known missing slide assets.
+- [Dataset and preparation details](docs/data-and-prerequisites.md) and [experiment records](docs/experiments.md).
+
+The historical project guides describe earlier snapshots; consult the run index and reports for the status of each experiment.
