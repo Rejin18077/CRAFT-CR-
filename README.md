@@ -55,3 +55,7 @@ The following results are from the seed-42 run with 512 training triplets, 20 ep
 | C3 | Optical + radar | 0.0472 | 0.0389 | 26.29 | 8.99 | 0.774 |
 
 The [run index](results/RUNS.md) records the source runs and additional caveats; see [experiments and interpretation](docs/experiments.md) for how to navigate the evidence.
+
+## Gate analysis
+
+The C2 gate was checked on 128 test images. Replacing radar with its per-image flat average changed test MAE from 0.0389 to 0.0393; the gate did not show the intended preference for radar under clouds. The [analysis script](analysis/gate_check.py) and [saved summaries](results/gate_check/) are provided, but reproducing this check requires the original checkpoints and data.
