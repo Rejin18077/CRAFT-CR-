@@ -1,5 +1,7 @@
 # CRAFT-CR — proposed architecture
 
+> Historical research notes: commands and status statements describe earlier experiments. See the [repository README](../README.md) for the current entry point and availability of data and weights.
+
 This folder contains only the proposed **C3 cloud-aware SAR–optical fusion model** and code directly related to running it. It does not contain the separate comparison models, external repositories, datasets, or paper files. The existing research project remains separate and unchanged.
 
 ## Contents
