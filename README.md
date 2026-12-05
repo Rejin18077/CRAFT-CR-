@@ -28,3 +28,15 @@ python -m pip install -r CRAFT-CR/requirements.txt
 ```
 
 The proposed project also has its own [requirements](CRAFT-CR-Proposed/requirements.txt). To fetch the pinned third-party baseline repositories, run `bash setup_external.sh` from the repository root; it needs network access. External code is not included here.
+
+## Run checks and prepare data
+
+Run the proposed model's synthetic forward pass without a checkpoint or dataset:
+
+```bash
+cd CRAFT-CR-Proposed
+python scripts/demo.py
+python -m pytest -q
+```
+
+For the comparison project, run `cd CRAFT-CR && PYTHONPATH=src python -m pytest -q` from the repository root. Some tests require external code, original data or saved checkpoints and cannot pass without those artifacts. The dataset, model weights and upstream repositories are not included in this repository. See [data and prerequisites](docs/data-and-prerequisites.md) before training or evaluating.
