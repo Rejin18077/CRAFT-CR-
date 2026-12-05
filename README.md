@@ -16,3 +16,15 @@ CRAFT-CR is a research project exploring cloud removal from 13-band Sentinel-2 o
 | [`presentation/`](presentation/) and [`video/`](video/) | Slide and video source files. |
 
 Keep `CRAFT-CR` and `CRAFT-CR-Proposed` side by side: the comparison project imports shared components from the proposed project. See the [repository map](docs/repository-map.md).
+
+## Set up
+
+From the repository root, create an environment and install the comparison project dependencies. Select the appropriate PyTorch build for your CPU or GPU if the default installation is unsuitable.
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r CRAFT-CR/requirements.txt
+```
+
+The proposed project also has its own [requirements](CRAFT-CR-Proposed/requirements.txt). To fetch the pinned third-party baseline repositories, run `bash setup_external.sh` from the repository root; it needs network access. External code is not included here.
